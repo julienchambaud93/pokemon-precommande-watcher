@@ -1130,7 +1130,7 @@
     },
     "Zadoys::15813123735935": {
       "title": "30th Celebration Mew Figure Collection EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-mew-figure-collection-englisch",
       "cat": "set_other"
@@ -1284,7 +1284,7 @@
     },
     "Zadoys::15773658579327": {
       "title": "30th Celebration Sylveon ex Tin EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-sylveon-ex-tin-englsich",
       "cat": "set_other"
@@ -4259,7 +4259,7 @@
     },
     "Poke Swiss::16370664178051": {
       "title": "Pokémon - 2026 30th Celebrations - Lycanroc",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-lycanroc",
       "cat": "set_other"
@@ -4595,7 +4595,7 @@
     },
     "Zadoys::16020542423423": {
       "title": "Greninja ex 30C 021 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/greninja-ex-30th-celebration-021-englisch",
       "cat": "set_other"
@@ -5463,7 +5463,7 @@
     },
     "Zadoys::16049360241023": {
       "title": "30th Celebration Booster Box Simplified Chinese",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://zadoys.ch/products/pokemon-30th-celebration-booster-box-simplified-chinese",
       "cat": "set_other"
@@ -5883,7 +5883,7 @@
     },
     "Pikaversum::15999326847350": {
       "title": "Pokémon TCG: 30th Celebration Ditto Premium Collection",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-ditto-premium-collection",
       "cat": "set_other"
@@ -6597,7 +6597,7 @@
     },
     "Pikaversum::16004460773750": {
       "title": "Pokémon TCG Bundle: 30° Anniversario Collezione con statuina Mew + Collezione con statuina Mewtwo (Italienisch)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://pikaversum.ch/products/pokemon-tcg-bundle-30th-celebration-mew-figure-collection-mewtwo-figure-collection-italienisch",
       "cat": "set_other"
@@ -6898,7 +6898,7 @@
     },
     "Zadoys::16091822096767": {
       "title": "Rayquaza EX 30C DRX85 DE",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://zadoys.ch/products/rayquaza-ex-30-jahre-drx85-deutsch",
       "cat": "set_other"
@@ -8225,6 +8225,27 @@
       "lang": "EN",
       "url": "https://tmsbricksshop.ch/products/pokemon-greninja-ex-30th-celebration-30c-021-englisch-einzelkarte",
       "cat": "set_other"
+    },
+    "AmazinGames::15320222498891": {
+      "title": "Pokémon 30° anniversario – collezione ultra premium - ITA",
+      "available": true,
+      "lang": "?",
+      "url": "https://amazingames.ch/products/pokemon-30-anniversario-collezione-ultra-premium-ita",
+      "cat": "target_upc"
+    },
+    "Cardmaniac::10383722217647": {
+      "title": "Pokémon TCG – Ultra-Premium-Kollektion 30 Jahre – Nacht",
+      "available": true,
+      "lang": "?",
+      "url": "https://cardmaniac.ch/products/pokemon-tcg-ultra-premium-kollektion-30-jahre-nacht",
+      "cat": "target_upc"
+    },
+    "Cardmaniac::10383676244143": {
+      "title": "Pokémon TCG – Ultra-Premium-Kollektion 30 Jahre – Tag",
+      "available": true,
+      "lang": "?",
+      "url": "https://cardmaniac.ch/products/pokemon-tcg-ultra-premium-kollektion-30-jahre-tag",
+      "cat": "target_upc"
     }
   },
   "html": {
@@ -8829,7 +8850,8 @@
     "<f015ac5ed35d46818c941f002fb7c89f@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>",
     "<79fff21ab3ce4b5d9e95f6c794f4078e@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<1c37d1d015014aa295aa604e3ee0e4e0@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
-    "<8ba8b3dd4754468f9aedb340c3991125@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
+    "<8ba8b3dd4754468f9aedb340c3991125@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<5e7614121c564e4ea3568170df74b46f@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>"
   ],
   "mail_initialized": true
 }
