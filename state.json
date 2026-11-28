@@ -1172,7 +1172,7 @@
     },
     "Zadoys::15802844610943": {
       "title": "30th Celebration Ultra Premium Collection Night EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-ultra-premium-collection-night-englisch",
       "cat": "target_upc"
@@ -8235,7 +8235,7 @@
     },
     "Cardmaniac::10383722217647": {
       "title": "Pokémon TCG – Ultra-Premium-Kollektion 30 Jahre – Nacht",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-ultra-premium-kollektion-30-jahre-nacht",
       "cat": "target_upc"
@@ -8246,6 +8246,55 @@
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-ultra-premium-kollektion-30-jahre-tag",
       "cat": "target_upc"
+    },
+    "Pokereaves::10928076489051": {
+      "title": "Pokemon Mega 30th anniversary Elite Trainer Box (ETB) - Français",
+      "available": true,
+      "lang": "EN",
+      "url": "https://www.pokereaves.ch/products/pokemon-mega-30th-anniversary-elite-trainer-box-etb-francais",
+      "cat": "target_etb"
+    },
+    "Pokereaves::10928075309403": {
+      "title": "Pokemon Ditto Premium collection 30th anniversary - Français",
+      "available": true,
+      "lang": "EN",
+      "url": "https://www.pokereaves.ch/products/pokemon-ditto-premium-collection-30th-anniversary-francais",
+      "cat": "set_other"
+    },
+    "Pokereaves::10928074129755": {
+      "title": "Pokemon 30th anniversary Espeon BATTLE DECK - Français",
+      "available": true,
+      "lang": "EN",
+      "url": "https://www.pokereaves.ch/products/pokemon-30th-anniversary-espeon-battle-deck-francais",
+      "cat": "set_other"
+    },
+    "Pokereaves::10928073834843": {
+      "title": "Pokemon 30th anniversary Umbreon BATTLE DECK - Français",
+      "available": true,
+      "lang": "EN",
+      "url": "https://www.pokereaves.ch/products/pokemon-30th-anniversary-umbreon-battle-deck-francais",
+      "cat": "set_other"
+    },
+    "Pokereaves::10927315321179": {
+      "title": "Damaged box Pokemon Mega 30th anniversary Elite Trainer Box (ETB) - ENGLISH",
+      "available": true,
+      "lang": "EN",
+      "url": "https://www.pokereaves.ch/products/damaged-box-pokemon-mega-30th-anniversary-elite-trainer-box-etb-english",
+      "cat": "target_etb"
+    },
+    "TMS Bricks Shop::16216256020862": {
+      "title": "Pokémon: Galarian Meowth – 30th Celebration (30C 141) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-galarian-meowth-30th-celebration-30c-141-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16216255955326": {
+      "title": "Pokémon: Lavados – 30 Jahre (30C 130) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-lavados-30-jahre-30c-130-deutsch-einzelkarte",
+      "cat": "set_other"
     }
   },
   "html": {
