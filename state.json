@@ -465,7 +465,7 @@
     },
     "Pokécado::10939227799894": {
       "title": "Pokémon 30th Celebration Tech Sticker Collection (EN)",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://www.pokecado.ch/products/pokemon-30th-anniversary-tech-sticker-collection-en",
       "cat": "set_other"
@@ -1151,7 +1151,7 @@
     },
     "Zadoys::15813091557759": {
       "title": "30th Celebtration Ditto Premium Kollektion DE",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebtration-ditto-premium-kollektion-deutsch",
       "cat": "set_other"
@@ -1179,7 +1179,7 @@
     },
     "Zadoys::15802683228543": {
       "title": "30th Celebration Ultra Premium Collection Day EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-ultra-premium-collection-day-englisch",
       "cat": "target_upc"
@@ -1676,7 +1676,7 @@
     },
     "LaschoCards::11495143539029": {
       "title": "Pokémon TCG - 30th Celebration ex Tin",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://laschocards.ch/products/pokemon-tcg-30th-celebration-ex-tin",
       "cat": "set_other"
@@ -3615,7 +3615,7 @@
     },
     "Pikaversum::15904829702518": {
       "title": "Pokémon TCG: 30th Celebration Battle Deck 2er-Set – Espeon ex & Umbreon ex",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-battle-deck-2er-set-espeon-ex-umbreon-ex",
       "cat": "set_other"
@@ -7731,7 +7731,7 @@
     },
     "Zadoys::16097361002879": {
       "title": "30th Celebration Mew Figuren Kollektion DE",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-mew-figuren-kollektion-deutsch",
       "cat": "set_other"
@@ -8900,7 +8900,8 @@
     "<79fff21ab3ce4b5d9e95f6c794f4078e@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<1c37d1d015014aa295aa604e3ee0e4e0@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<8ba8b3dd4754468f9aedb340c3991125@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
-    "<5e7614121c564e4ea3568170df74b46f@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>"
+    "<5e7614121c564e4ea3568170df74b46f@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>",
+    "<3c7d2dd13024481b9b8f3230391b6ed4@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>"
   ],
   "mail_initialized": true
 }
