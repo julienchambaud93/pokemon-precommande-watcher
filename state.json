@@ -2551,7 +2551,7 @@
     },
     "Pokereaves::10678953410907": {
       "title": "Pokémon 30th Anniversaire Bundle - Français",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/pokemon-30th-anniversaire-bundle-francais",
       "cat": "set_other"
@@ -8573,7 +8573,7 @@
   },
   "hb": {
     "minuit": "2026-11-29",
-    "midi": "2026-11-24"
+    "midi": "2026-11-30"
   },
   "seeded_sites": [
     "Pokecard Store",
@@ -8651,7 +8651,7 @@
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Night-Collection-EN": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Collection": "out",
-    "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Night-Collection": "out",
+    "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Night-Collection": "in",
     "MaRo Shop::https://www.maro-shop.ch/products/pokemon-30-jahre-top-trainer-box-ttb-de": "out",
     "MaRo Shop::https://www.maro-shop.ch/products/pokemon-30th-celebration-elite-trainer-box-etb-en": "out",
     "PikaStore::https://www.pikastore.ch/products/preco-pokemon-fr-etb-coffret-dresseur-delite-me05-5-30e-anniversaire": "out",
