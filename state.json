@@ -4210,7 +4210,7 @@
     },
     "Poke Swiss::16370703663491": {
       "title": "Pokémon - 2026 30th Celebrations - Salarsen",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-baudrive-copie",
       "cat": "set_other"
@@ -4322,7 +4322,7 @@
     },
     "Poke Swiss::16370604835203": {
       "title": "Pokémon - 2026 30th Celebrations - Baggiguane",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-baggiguane",
       "cat": "set_other"
@@ -4686,7 +4686,7 @@
     },
     "Poke Swiss::16391320306051": {
       "title": "Pokémon - 2026 30th Celebrations - Lokhlass",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-artikodin-1",
       "cat": "set_other"
@@ -4735,7 +4735,7 @@
     },
     "Poke Swiss::16391334953347": {
       "title": "Pokémon - 2026 30th Celebrations - Lougaroc",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-lougaroc",
       "cat": "set_other"
