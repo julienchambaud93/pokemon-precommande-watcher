@@ -164,7 +164,7 @@
     },
     "LaschoCards::11339880071509": {
       "title": "Pokémon TCG - 30th Celebration Booster Box JPN m6a",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://laschocards.ch/products/pokemon-tcg-30th-celebration-booster-box-jpn-m6a",
       "cat": "set_other"
@@ -1060,14 +1060,14 @@
     },
     "Detsuki::15877189468504": {
       "title": "Pokémon 30th Anniversary First Partner Special Illustration Card Set Vol. 2",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-anniversary-first-partner-special-illustration-card-set-vol-2",
       "cat": "set_other"
     },
     "Detsuki::15798741565784": {
       "title": "Pokémon 30th Anniversary First Partner Special Illustration Card Set Vol. 1",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-anniversary-first-partner-special-illustration-card-set-vol-1",
       "cat": "set_other"
@@ -3559,7 +3559,7 @@
     },
     "Detsuki::16032590922072": {
       "title": "Pokémon 30th Anniversary First Partner Special Illustration Card Set Vol. 3",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-anniversary-first-partner-special-illustration-card-set-vol-3",
       "cat": "set_other"
@@ -3902,7 +3902,7 @@
     },
     "Poke Swiss::16364094423427": {
       "title": "Pokémon - 2026 30th Celebrations -  Ectoplasma ex",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-ectoplasma-ex-1",
       "cat": "set_other"
@@ -3923,7 +3923,7 @@
     },
     "Poke Swiss::16364090655107": {
       "title": "Pokémon - 2026 30th Celebrations -  Mew ex",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-mew-ex",
       "cat": "set_other"
@@ -3937,7 +3937,7 @@
     },
     "Poke Swiss::16364075483523": {
       "title": "Pokémon - 2026 30th Celebrations -  Ectoplasma",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-ectoplasma",
       "cat": "set_other"
@@ -3958,14 +3958,14 @@
     },
     "Poke Swiss::16364066079107": {
       "title": "Pokémon - 2026 30th Celebrations - Artikodin",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-artikodin",
       "cat": "set_other"
     },
     "Poke Swiss::16364065554819": {
       "title": "Pokémon - 2026 30th Celebrations - Ekaiser",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-ekaiser",
       "cat": "set_other"
@@ -4021,7 +4021,7 @@
     },
     "Poke Swiss::16364032065923": {
       "title": "Pokémon - 2026 30th Celebrations - Lugulabre",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-lugulabre",
       "cat": "set_other"
@@ -4105,7 +4105,7 @@
     },
     "Detsuki::16075606262104": {
       "title": "Pokémon 30th Celebration Display (30thC)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-celebration-display-30thc",
       "cat": "set_other"
@@ -4203,7 +4203,7 @@
     },
     "Poke Swiss::16370708087171": {
       "title": "Pokémon - 2026 30th Celebrations - Chochodile Ex",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-salarsen-copie",
       "cat": "set_other"
@@ -4252,7 +4252,7 @@
     },
     "Poke Swiss::16370667684227": {
       "title": "Pokémon - 2026 30th Celebrations - Jirachi Ex",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-jirachi-ex",
       "cat": "set_other"
@@ -4273,14 +4273,14 @@
     },
     "Poke Swiss::16370656936323": {
       "title": "Pokémon - 2026 30th Celebrations - Electhor",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-sulfura-copie-1",
       "cat": "set_other"
     },
     "Poke Swiss::16370654904707": {
       "title": "Pokémon - 2026 30th Celebrations - Morpeko",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-drattak-ex-copie",
       "cat": "set_other"
@@ -4308,14 +4308,14 @@
     },
     "Poke Swiss::16370616893827": {
       "title": "Pokémon - 2026 30th Celebrations - Sulfura",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-sulfura",
       "cat": "set_other"
     },
     "Poke Swiss::16370612601219": {
       "title": "Pokémon - 2026 30th Celebrations - Miaouss d'Alola",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-miaouss-dalola",
       "cat": "set_other"
@@ -4462,7 +4462,7 @@
     },
     "Detsuki::16081977573720": {
       "title": "Pokémon 30th Celebration Dream Figure Pikachu Set Blind Box",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-celebration-dream-figure-pikachu-set-blind-box",
       "cat": "set_other"
@@ -4693,14 +4693,14 @@
     },
     "Poke Swiss::16391309820291": {
       "title": "Pokémon - 2026 30th Celebrations - Famignol",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-famignol",
       "cat": "set_other"
     },
     "Poke Swiss::16391306543491": {
       "title": "Pokémon - 2026 30th Celebrations -  Mewtwo ex",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-mewtwo-ex",
       "cat": "set_other"
@@ -4721,7 +4721,7 @@
     },
     "Detsuki::16113307877720": {
       "title": "Pokémon 30th Celebration Premium Deck Set Espeon & Umbreon",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-celebration-premium-deck-set-espeon-umbreon",
       "cat": "set_other"
@@ -4742,7 +4742,7 @@
     },
     "Poke Swiss::16391334756739": {
       "title": "Pokémon - 2026 30th Celebrations - Noadkoko d'Alola",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-noadkoko-dalola",
       "cat": "set_other"
@@ -4770,14 +4770,14 @@
     },
     "Poke Swiss::16391340884355": {
       "title": "Pokémon - 2026 30th Celebrations - Zorua de Hisui",
-      "available": false,
+      "available": true,
       "lang": "DE",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-zorua-de-hisui",
       "cat": "set_other"
     },
     "Poke Swiss::16391340360067": {
       "title": "Pokémon - 2026 30th Celebrations - Darkrai & Cresselia Légende",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-darkrai-cresselia-legende",
       "cat": "set_other"
@@ -5057,7 +5057,7 @@
     },
     "Detsuki::16113176576344": {
       "title": "Pokémon Mega Evolutions Delta Reign Display Box (ME06)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-mega-evolutions-delta-reign-display-box-me06",
       "cat": "set_other"
@@ -5225,7 +5225,7 @@
     },
     "Zadoys::16041005416831": {
       "title": "Règne Delta Booster Bundle FR",
-      "available": true,
+      "available": false,
       "lang": "FR",
       "url": "https://zadoys.ch/products/pokemon-mega-series-regne-delta-booster-bundle-franzoesisch",
       "cat": "set_other"
@@ -5442,7 +5442,7 @@
     },
     "Poke Swiss::16416426066307": {
       "title": "Pokémon - 2026 30th Celebrations FR -  Mewtwo ex",
-      "available": false,
+      "available": true,
       "lang": "FR",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-fr-mewtwo-ex",
       "cat": "set_other"
@@ -5456,7 +5456,7 @@
     },
     "Poke Swiss::16416409256323": {
       "title": "Pokémon - 2026 30th Celebrations FR - Rondoudou d'Erika",
-      "available": false,
+      "available": true,
       "lang": "FR",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-fr-rondoudou-derika",
       "cat": "set_other"
@@ -8490,6 +8490,13 @@
       "available": false,
       "lang": "EN",
       "url": "https://tmsbricksshop.ch/products/pokemon-aarune-delta-reign-dlr-089-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16224441205118": {
+      "title": "Pokémon: Hisuian Zoroark – 30th Celebration (30C 123) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-hisuian-zoroark-30th-celebration-30c-123-englisch-einzelkarte",
       "cat": "set_other"
     }
   },
