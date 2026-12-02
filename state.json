@@ -1116,7 +1116,7 @@
     },
     "Zadoys::15813126816127": {
       "title": "30th Celebration Mewtwo Figure Collection EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-mewtwo-figure-collection-englisch",
       "cat": "set_other"
@@ -1130,7 +1130,7 @@
     },
     "Zadoys::15813123735935": {
       "title": "30th Celebration Mew Figure Collection EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-mew-figure-collection-englisch",
       "cat": "set_other"
@@ -2026,7 +2026,7 @@
     },
     "Pikaversum::15839832637814": {
       "title": "Pokémon TCG: 30th Celebration Elite Trainer Box",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-elite-trainer-box",
       "cat": "target_etb"
@@ -2110,7 +2110,7 @@
     },
     "Zadoys::15813172658559": {
       "title": "Règne Delta Booster Box FR",
-      "available": true,
+      "available": false,
       "lang": "FR",
       "url": "https://zadoys.ch/products/pokemon-mega-series-regne-delta-me06-booster-box-franzoesisch",
       "cat": "set_other"
@@ -2922,7 +2922,7 @@
     },
     "Pikaversum::15867144110454": {
       "title": "Pokémon TCG: 30th Celebration Booster Bundle",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-booster-bundle",
       "cat": "set_other"
@@ -3664,7 +3664,7 @@
     },
     "TMS Bricks Shop::16110126203262": {
       "title": "Pokémon: Hisuian Zorua – 30th Celebration (30C 145) – Einzelkarte",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://tmsbricksshop.ch/products/pokemon-hisuian-zorua-30th-celebration-30c-145-einzelkarte",
       "cat": "set_other"
@@ -5302,7 +5302,7 @@
     },
     "Pokecard Store::15585909113207": {
       "title": "Pokémon 30th Celebration Charizard Figure (CN)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://pokecard.store/products/pokemon-30th-celebration-charizard-figure-cn",
       "cat": "set_other"
@@ -6730,7 +6730,7 @@
     },
     "Pokereaves::10886462144859": {
       "title": "Pokemon Mega 30th anniversary Ultra Premium Collection - French",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/pre-order-1x-pokemon-mega-30th-anniversary-ultra-or-special-premium-collection-english-copy",
       "cat": "target_upc"
@@ -7346,7 +7346,7 @@
     },
     "Swiss Pokéshop::11567472181575": {
       "title": "Méga-Sarmuraï‑ex 011/103 — Pokémon Règne Delta (ME06)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-011-mega-sarmurai-ex",
       "cat": "set_other"
@@ -7360,49 +7360,49 @@
     },
     "Swiss Pokéshop::11567472116039": {
       "title": "Motisma Chaleur‑ex 023/103 — Pokémon Règne Delta (ME06)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-023-motisma-chaleur-ex",
       "cat": "set_other"
     },
     "Swiss Pokéshop::11567472083271": {
       "title": "Froussardine‑ex 029/103 — Pokémon Règne Delta (ME06)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-029-froussardine-ex",
       "cat": "set_other"
     },
     "Swiss Pokéshop::11567472017735": {
       "title": "Raikou‑ex 033/103 — Pokémon Règne Delta (ME06)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-033-raikou-ex",
       "cat": "set_other"
     },
     "Swiss Pokéshop::11567471984967": {
       "title": "Méga-Golemastoc‑ex 047/103 — Pokémon Règne Delta (ME06)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-047-mega-golemastoc-ex",
       "cat": "set_other"
     },
     "Swiss Pokéshop::11567471952199": {
       "title": "Zoroark‑ex 067/103 — Pokémon Règne Delta (ME06)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-067-zoroark-ex",
       "cat": "set_other"
     },
     "Swiss Pokéshop::11567471886663": {
       "title": "Méga-Sepiatroce‑ex 069/103 — Pokémon Règne Delta (ME06)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-069-mega-sepiatroce-ex",
       "cat": "set_other"
     },
     "Swiss Pokéshop::11567471821127": {
       "title": "Méga-Rayquaza‑ex 084/103 — Pokémon Règne Delta (ME06)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-084-mega-rayquaza-ex",
       "cat": "set_other"
@@ -7514,7 +7514,7 @@
     },
     "Swiss Pokéshop::11567471034695": {
       "title": "Méga-Sarmuraï‑ex 118/103 — Pokémon Règne Delta (ME06)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-118-mega-sarmurai-ex",
       "cat": "set_other"
@@ -7556,7 +7556,7 @@
     },
     "Swiss Pokéshop::11567470772551": {
       "title": "Flambusard‑ex 124/103 — Pokémon Règne Delta (ME06)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-124-flambusard-ex",
       "cat": "set_other"
@@ -8561,6 +8561,69 @@
       "lang": "DE",
       "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-ex-30-jahre-30c-054-deutsch-einzelkarte",
       "cat": "set_other"
+    },
+    "Swiss Pokéshop::11645359128903": {
+      "title": "Évoli 116/128 — Pokémon 30ᵉ Anniversaire (30C)",
+      "available": true,
+      "lang": "?",
+      "url": "https://swiss-pokeshop.ch/products/carte-evoli-30c-116",
+      "cat": "set_other"
+    },
+    "Swiss Pokéshop::11645359030599": {
+      "title": "Pikachu 046/128 — Pokémon 30ᵉ Anniversaire (30C)",
+      "available": true,
+      "lang": "?",
+      "url": "https://swiss-pokeshop.ch/products/carte-pikachu-30c-046",
+      "cat": "set_other"
+    },
+    "Swiss Pokéshop::11645354606919": {
+      "title": "Mewtwo 063/128 — Pokémon 30ᵉ Anniversaire (30C)",
+      "available": true,
+      "lang": "?",
+      "url": "https://swiss-pokeshop.ch/products/carte-mewtwo-30c-063",
+      "cat": "set_other"
+    },
+    "Zadoys::16127034786175": {
+      "title": "Lusardin ex DLR 120 DE",
+      "available": true,
+      "lang": "DE",
+      "url": "https://zadoys.ch/products/lusardin-ex-delta-herrschaft-120-deutsch",
+      "cat": "set_other"
+    },
+    "Zadoys::16127021187455": {
+      "title": "Pikachu 30C 040 DE",
+      "available": true,
+      "lang": "DE",
+      "url": "https://zadoys.ch/products/pikachu-30-jahre-131-deutsch",
+      "cat": "set_other"
+    },
+    "Zadoys::16127017648511": {
+      "title": "Mew ex 30C 066 DE",
+      "available": true,
+      "lang": "DE",
+      "url": "https://zadoys.ch/products/mew-ex-30-jahre-066-deutsch",
+      "cat": "set_other"
+    },
+    "Zadoys::16127008178559": {
+      "title": "Jirachi ex 30C 102 DE",
+      "available": true,
+      "lang": "DE",
+      "url": "https://zadoys.ch/products/jirachi-ex-30-jahre-102-deutsch",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16227261514110": {
+      "title": "Pokémon: Salamence ex – 30th Celebration (30C 109) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-salamence-ex-30th-celebration-30c-109-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16227260924286": {
+      "title": "Pokémon: Jirachi ex – 30th Celebration (30C 102) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-jirachi-ex-30th-celebration-30c-102-englisch-einzelkarte",
+      "cat": "set_other"
     }
   },
   "html": {
@@ -9169,7 +9232,8 @@
     "<5e7614121c564e4ea3568170df74b46f@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>",
     "<3c7d2dd13024481b9b8f3230391b6ed4@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>",
     "<3d32e32a322f4a928ebb894ef9f6dd98@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
-    "<78ea4adb0eca4f798a37783ec1ccd960@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
+    "<78ea4adb0eca4f798a37783ec1ccd960@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<b0cabf4d12ea40b7aaf5554085061644@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
   ],
   "mail_initialized": true
 }
