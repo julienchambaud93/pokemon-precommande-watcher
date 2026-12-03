@@ -1543,7 +1543,7 @@
     },
     "Poke Swiss::16175424635267": {
       "title": "[Précommande] Pokémon 30th Celebration ex Box FR/EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-ex-box-fr-en",
       "cat": "set_other"
@@ -9320,7 +9320,8 @@
     "<b0cabf4d12ea40b7aaf5554085061644@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<24ec5ca348f04d19acb11243f97278ab@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<5bf658c283b34beaab21a636e20406d7@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
-    "<9d16e609897c4bc79564b77083fbfbb2@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
+    "<9d16e609897c4bc79564b77083fbfbb2@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<f191a70bdb5b491b9789966579a7e5e3@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
   ],
   "mail_initialized": true
 }
