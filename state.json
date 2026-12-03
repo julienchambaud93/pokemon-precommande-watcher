@@ -920,7 +920,7 @@
     },
     "PikaStore::15828690600310": {
       "title": "🟣[PRÉCO] Pokémon (EN) - ETB Coffret Dresseur d'Élite - ME05.5 30e Anniversaire",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.pikastore.ch/products/preco-pokemon-en-etb-coffret-dresseur-delite-me05-5-30e-anniversaire",
       "cat": "target_etb"
@@ -2215,7 +2215,7 @@
     },
     "PikaStore::15844445782390": {
       "title": "🟣[PRÉCO] Pokémon (EN) - Collection autocollant réajustable (set de 2) - ME05.5 30e Anniversaire",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.pikastore.ch/products/preco-pokemon-en-collection-autocollant-reajustable-set-de-2-me05-5-30e-anniversaire",
       "cat": "set_other"
@@ -2943,7 +2943,7 @@
     },
     "PikaStore::15863714447734": {
       "title": "🟣[PRÉCO] Pokémon (EN) - Bundle de 6 boosters - ME05.5 30e Anniversaire",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.pikastore.ch/products/preco-pokemon-en-bundle-de-6-boosters-me05-5-30e-anniversaire",
       "cat": "set_other"
