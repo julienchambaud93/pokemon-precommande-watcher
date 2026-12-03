@@ -1242,7 +1242,7 @@
     },
     "Zadoys::15775117214079": {
       "title": "30th Celebration Tech Sticker Collection FR",
-      "available": true,
+      "available": false,
       "lang": "FR",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-tech-sticker-collection-franzoesisch",
       "cat": "set_other"
@@ -1284,28 +1284,28 @@
     },
     "Zadoys::15773658579327": {
       "title": "30th Celebration Sylveon ex Tin EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-sylveon-ex-tin-englsich",
       "cat": "set_other"
     },
     "Zadoys::15773649863039": {
       "title": "30th Celebration Greninja ex Tin EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-greninja-ex-tin-englisch",
       "cat": "set_other"
     },
     "Zadoys::15773647733119": {
       "title": "30th Celebration Feelinara ex Tin DE",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-feelinara-ex-tin-deutsch",
       "cat": "set_other"
     },
     "Zadoys::15773646029183": {
       "title": "30th Celebration Quajutsu ex Tin DE",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-quajutsu-ex-tin-deutsch",
       "cat": "set_other"
@@ -1529,42 +1529,42 @@
     },
     "Poke Swiss::16175463006595": {
       "title": "[Précommande] Pokémon 30th Celebration Poster Collection FR/EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-poster-collection-fr-en",
       "cat": "set_other"
     },
     "Poke Swiss::16175434858883": {
-      "title": "[Précommande] Pokémon 30th Celebration Tins FR/EN",
-      "available": false,
+      "title": "Pokémon - 30th Celebration Tins - FR/EN",
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-tins-fr-en",
       "cat": "target_etb"
     },
     "Poke Swiss::16175424635267": {
       "title": "[Précommande] Pokémon 30th Celebration ex Box FR/EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-ex-box-fr-en",
       "cat": "set_other"
     },
     "Poke Swiss::16175287861635": {
-      "title": "[Précommande] Pokémon 30th Celebration Tech Sticker Collection FR/EN",
-      "available": false,
+      "title": "Pokémon - 30th Celebration Tech Sticker Collection - FR/EN",
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-tech-sticker-collection-fr-en",
       "cat": "target_etb"
     },
     "Poke Swiss::16175197684099": {
-      "title": "[Précommande] Pokémon 30th Celebration 2 Pack Blister FR/EN",
-      "available": false,
+      "title": "Pokémon - 30th Celebration 2 Pack Blister - FR/EN",
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-2-pack-blister-fr-en",
       "cat": "target_etb"
     },
     "Poke Swiss::16174950482307": {
-      "title": "[Précommande] Pokémon 30th Celebration Elite Trainer Box FR/EN",
-      "available": false,
+      "title": "Pokémon - 30th Celebration Elite Trainer Box - FR/EN",
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-elite-trainer-box-fr-en",
       "cat": "target_etb"
@@ -2145,7 +2145,7 @@
     },
     "Zadoys::15813139759487": {
       "title": "Delta Reign Elite Trainer Box EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-me06-elite-trainer-box-englisch",
       "cat": "target_etb"
@@ -2495,7 +2495,7 @@
     },
     "Poke Swiss::16175351497091": {
       "title": "[Précommande] Pokémon 30th Celebration Binder Collection FR/EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-binder-collection-fr-en",
       "cat": "set_other"
@@ -2572,14 +2572,14 @@
     },
     "Poke Swiss::16175004582275": {
       "title": "Pokémon - 30th Celebration Mini Tins FR/EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-30th-celebration-mini-tins-fr-en",
       "cat": "target_etb"
     },
     "Poke Swiss::16174970896771": {
-      "title": "Pokémon - 30th Celebration Booster Bundle FR/EN",
-      "available": false,
+      "title": "Pokémon - 30th Celebration Booster Bundle - FR/EN",
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-booster-bundle-fr-en",
       "cat": "target_etb"
@@ -2824,14 +2824,14 @@
     },
     "Outpost Brussels::16016232218958": {
       "title": "Pokémon - ME6 - Delta Reign 3-Pack Blister - EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://outpostbrussels.be/products/pokemon-me6-delta-reign-3-pack-blister-en",
       "cat": "set_other"
     },
     "Outpost Brussels::16016232153422": {
       "title": "Pokémon - ME6 - Delta Reign Booster Bundle (6) - EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://outpostbrussels.be/products/pokemon-me6-delta-reign-booster-bundle-6-en",
       "cat": "set_other"
@@ -3902,7 +3902,7 @@
     },
     "Poke Swiss::16364094423427": {
       "title": "Pokémon - 2026 30th Celebrations -  Ectoplasma ex",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-ectoplasma-ex-1",
       "cat": "set_other"
@@ -4063,7 +4063,7 @@
     },
     "Zadoys::15909047796095": {
       "title": "Delta Reign Booster Bundle EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-delta-reign-booster-bundle-englisch",
       "cat": "set_other"
@@ -4203,7 +4203,7 @@
     },
     "Poke Swiss::16370708087171": {
       "title": "Pokémon - 2026 30th Celebrations - Chochodile Ex",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-salarsen-copie",
       "cat": "set_other"
@@ -5015,7 +5015,7 @@
     },
     "Zadoys::16023479189887": {
       "title": "Pikachu 30C 049 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-30th-celebration-049-englisch",
       "cat": "set_other"
@@ -5106,14 +5106,14 @@
     },
     "Poke Swiss::16175133065603": {
       "title": "[Précommande] Pokémon 30th Celebration Ditto Premium Coll. FR/EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-ditto-premium-coll-fr-en",
       "cat": "set_other"
     },
     "Poke Swiss::16175108751747": {
       "title": "[Précommande] Pokémon 30th Celebration Figure Collection FR/EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-figure-collection-fr-en",
       "cat": "set_other"
@@ -6121,7 +6121,7 @@
     },
     "Pikaversum::16004711547254": {
       "title": "Carvanha (German) [DLR - 061/103]",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://pikaversum.ch/products/carvanha-dlr-061-103",
       "cat": "set_other"
@@ -6799,7 +6799,7 @@
       "cat": "target_etb"
     },
     "Pokereaves::10334441242971": {
-      "title": "Pokemon Mega 30th anniversary Ultra or Special Premium Collection - ENGLISH",
+      "title": "Pokemon Mega 30th anniversary Ultra Premium Collection - ENGLISH",
       "available": true,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/pre-order-pokemon-mega-evolution-perfect-order-36-packs-english-copy",
@@ -8624,6 +8624,90 @@
       "lang": "EN",
       "url": "https://tmsbricksshop.ch/products/pokemon-jirachi-ex-30th-celebration-30c-102-englisch-einzelkarte",
       "cat": "set_other"
+    },
+    "Collecting Cloud::16682821419357": {
+      "title": "Pokémon - Mega Evolution - Delta Reign Elite Trainer Box (EN)",
+      "available": false,
+      "lang": "EN",
+      "url": "https://collecting.cloud/products/pokemon-mega-evolution-delta-reign-elite-trainer-box-en",
+      "cat": "target_etb"
+    },
+    "Poke Swiss::16459704893827": {
+      "title": "Pokémon -  30th Celebration EN - Booster",
+      "available": true,
+      "lang": "EN",
+      "url": "https://poke-swiss.ch/products/pokemon-30th-celebration-en-booster",
+      "cat": "set_other"
+    },
+    "Outpost Brussels::15842814034254": {
+      "title": "Pokémon - Collection Illustration Premiers Partenaires - Série 2 - FR",
+      "available": false,
+      "lang": "FR",
+      "url": "https://outpostbrussels.be/products/pokemon-collection-illustration-premiers-partenaires-serie-2-fr",
+      "cat": "set_other"
+    },
+    "Outpost Brussels::15842813903182": {
+      "title": "Pokémon - First Partner Illustration Collection - Series 2 - EN",
+      "available": false,
+      "lang": "EN",
+      "url": "https://outpostbrussels.be/products/pokemon-first-partner-illustration-collection-series-2-en",
+      "cat": "set_other"
+    },
+    "Outpost Brussels::10867402080590": {
+      "title": "Pokemon – 30 Years – First Partner Illustration Collection – Series 1 – EN",
+      "available": false,
+      "lang": "EN",
+      "url": "https://outpostbrussels.be/products/pokemon-30years-first-partner-illustration-collection-series-1-en",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16230012649854": {
+      "title": "Pokémon: Krokel-ex – 30 Jahre (30C 147) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-krokel-ex-30-jahre-30c-147-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16229980766590": {
+      "title": "Pokémon: Pikachu – 30th Celebration (30C 035) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30th-celebration-30c-035-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16229980635518": {
+      "title": "Pokémon: Pikachu – 30th Celebration (30C 026) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30th-celebration-30c-026-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16229395431806": {
+      "title": "Pokémon: Pikachu – 30th Celebration (30C 042) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30th-celebration-30c-042-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16229395333502": {
+      "title": "Pokémon: Pikachu – 30th Celebration (30C 047) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30th-celebration-30c-047-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16229395267966": {
+      "title": "Pokémon: Pikachu – 30th Celebration (30C 051) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30th-celebration-30c-051-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16229395202430": {
+      "title": "Pokémon: Pikachu – 30th Celebration (30C 023) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30th-celebration-30c-023-englisch-einzelkarte",
+      "cat": "set_other"
     }
   },
   "html": {
@@ -9233,7 +9317,8 @@
     "<3c7d2dd13024481b9b8f3230391b6ed4@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>",
     "<3d32e32a322f4a928ebb894ef9f6dd98@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<78ea4adb0eca4f798a37783ec1ccd960@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
-    "<b0cabf4d12ea40b7aaf5554085061644@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
+    "<b0cabf4d12ea40b7aaf5554085061644@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<24ec5ca348f04d19acb11243f97278ab@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
   ],
   "mail_initialized": true
 }
