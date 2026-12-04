@@ -759,7 +759,7 @@
     },
     "Outpost Brussels::15904443597134": {
       "title": "Pokémon · 30th Celebration - Umbreon ex Ultra-Premium Collection - EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://outpostbrussels.be/products/pokemon-30th-celebration-ultra-premium-collection-night-en-s",
       "cat": "target_upc"
@@ -773,7 +773,7 @@
     },
     "Outpost Brussels::15904443171150": {
       "title": "Pokémon · 30th Celebration - Espeon ex Ultra-Premium Collection - EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://outpostbrussels.be/products/pokemon-30th-celebration-ultra-premium-collection-day-en-s",
       "cat": "target_upc"
@@ -850,7 +850,7 @@
     },
     "Outpost Brussels::15904438911310": {
       "title": "Pokémon · 30e Anniversaire - Pack 2 Boosters Évoli - FR",
-      "available": false,
+      "available": true,
       "lang": "FR",
       "url": "https://outpostbrussels.be/products/pokemon-30e-anniversaire-pack-2-boosters-evoli-fr-s",
       "cat": "set_other"
@@ -892,7 +892,7 @@
     },
     "Outpost Brussels::15904439370062": {
       "title": "Pokémon · 30e Anniversaire - Coffret Poster - FR",
-      "available": false,
+      "available": true,
       "lang": "FR",
       "url": "https://outpostbrussels.be/products/pokemon-30e-anniversaire-coffret-poster-fr-s",
       "cat": "set_other"
@@ -1060,14 +1060,14 @@
     },
     "Detsuki::15877189468504": {
       "title": "Pokémon 30th Anniversary First Partner Special Illustration Card Set Vol. 2",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-anniversary-first-partner-special-illustration-card-set-vol-2",
       "cat": "set_other"
     },
     "Detsuki::15798741565784": {
       "title": "Pokémon 30th Anniversary First Partner Special Illustration Card Set Vol. 1",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-anniversary-first-partner-special-illustration-card-set-vol-1",
       "cat": "set_other"
@@ -1144,7 +1144,7 @@
     },
     "Zadoys::15813100306815": {
       "title": "30th Celebration Ditto Premium Collection EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-ditto-premium-collection-englisch",
       "cat": "set_other"
@@ -1942,7 +1942,7 @@
     },
     "MaRo Shop::15047248019832": {
       "title": "Pokémon - 30th Celebration - Ditto Premium Collection -EN-",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://www.maro-shop.ch/products/pokemon-30th-celebration-ditto-premium-collection-en",
       "cat": "set_other"
@@ -2747,14 +2747,14 @@
     },
     "Cardmaniac::8686144520367": {
       "title": "Pokémon TCG – Tech-Sticker-Kollektion 30 Jahre – Alola-Kokowei",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-tech-sticker-kollektion-30-jahre-alola-kokowei",
       "cat": "set_other"
     },
     "Cardmaniac::8686140424367": {
       "title": "Pokémon TCG – Tech-Sticker-Kollektion 30 Jahre – Lucario",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-tech-sticker-kollektion-30-jahre-lucario",
       "cat": "set_other"
@@ -2796,7 +2796,7 @@
     },
     "Cardmaniac::8685453639855": {
       "title": "Pokémon TCG - Ordner-Kollektion 30 Jahre",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-ordner-kollektion-30-jahre",
       "cat": "set_other"
@@ -3111,7 +3111,7 @@
     },
     "Cardmaniac::8697568133295": {
       "title": "Pokémon TCG – 30th Celebration Booster Box",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-30th-celebration-booster-box",
       "cat": "set_other"
@@ -3524,7 +3524,7 @@
     },
     "Pokecard Store::15561293463927": {
       "title": "Pokémon 30th Celebration Collection Display Box (CN)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://pokecard.store/products/pokemon-30th-celebration-collection-display-box-cn",
       "cat": "set_other"
@@ -3559,7 +3559,7 @@
     },
     "Detsuki::16032590922072": {
       "title": "Pokémon 30th Anniversary First Partner Special Illustration Card Set Vol. 3",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-anniversary-first-partner-special-illustration-card-set-vol-3",
       "cat": "set_other"
@@ -4105,7 +4105,7 @@
     },
     "Detsuki::16075606262104": {
       "title": "Pokémon 30th Celebration Display (30thC)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-celebration-display-30thc",
       "cat": "set_other"
@@ -4462,7 +4462,7 @@
     },
     "Detsuki::16081977573720": {
       "title": "Pokémon 30th Celebration Dream Figure Pikachu Set Blind Box",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-celebration-dream-figure-pikachu-set-blind-box",
       "cat": "set_other"
@@ -4686,7 +4686,7 @@
     },
     "Poke Swiss::16391320306051": {
       "title": "Pokémon - 2026 30th Celebrations - Lokhlass",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-artikodin-1",
       "cat": "set_other"
@@ -4721,7 +4721,7 @@
     },
     "Detsuki::16113307877720": {
       "title": "Pokémon 30th Celebration Premium Deck Set Espeon & Umbreon",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-celebration-premium-deck-set-espeon-umbreon",
       "cat": "set_other"
@@ -4735,7 +4735,7 @@
     },
     "Poke Swiss::16391334953347": {
       "title": "Pokémon - 2026 30th Celebrations - Lougaroc",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-lougaroc",
       "cat": "set_other"
@@ -4945,7 +4945,7 @@
     },
     "TMS Bricks Shop::16140229280126": {
       "title": "Pokémon: Arktos – 30 Jahre (30C 132) – Einzelkarte",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://tmsbricksshop.ch/products/pokemon-arktos-30-jahre-30c-132-einzelkarte",
       "cat": "set_other"
@@ -5057,14 +5057,14 @@
     },
     "Detsuki::16113176576344": {
       "title": "Pokémon Mega Evolutions Delta Reign Display Box (ME06)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-mega-evolutions-delta-reign-display-box-me06",
       "cat": "set_other"
     },
     "Detsuki::16113173889368": {
       "title": "Pokémon Mega Evolution Delta Reign Elite Trainer Box (ME06)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-mega-evolution-delta-reign-elite-trainer-box-me06",
       "cat": "target_etb"
@@ -5344,7 +5344,7 @@
     },
     "Cardmaniac::10359875895471": {
       "title": "Pokémon TCG – Kampfdeck 30 Jahre: Psiana‑ex",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-kampfdeck-30-jahre-psiana-ex",
       "cat": "set_other"
@@ -5967,7 +5967,7 @@
     },
     "Zaibatsu::11452214083926": {
       "title": "Pokémon |  30th Celebration | Elite Trainer Box + Battle Deck Set Bundle - EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zaibatsu.ch/products/pokemon-30th-celebration-destined-rivals-elite-trainer-box-bundle-en-02-10-2026-kopie",
       "cat": "target_etb"
@@ -6114,7 +6114,7 @@
     },
     "Pikaversum::16004711842166": {
       "title": "Adventure Lantern (German) [DLR - 090/103]",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://pikaversum.ch/products/adventure-lantern-dlr-090-103",
       "cat": "set_other"
@@ -6156,7 +6156,7 @@
     },
     "Pikaversum::16004709679478": {
       "title": "Pawmo (German) [DLR - 038/103]",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://pikaversum.ch/products/pawmo-dlr-038-103",
       "cat": "set_other"
@@ -7017,7 +7017,7 @@
     },
     "Swiss Pokéshop::11567474114887": {
       "title": "Ectoplasma-ex 090/128 — Pokémon 30ᵉ Anniversaire (30C)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-30c-090-ectoplasma-ex",
       "cat": "set_other"
@@ -8277,7 +8277,7 @@
     },
     "Pokereaves::10927315321179": {
       "title": "Damaged box Pokemon Mega 30th anniversary Elite Trainer Box (ETB) - ENGLISH",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/damaged-box-pokemon-mega-30th-anniversary-elite-trainer-box-etb-english",
       "cat": "target_etb"
@@ -8756,6 +8756,20 @@
       "available": false,
       "lang": "EN",
       "url": "https://tmsbricksshop.ch/products/pokemon-wishiwashi-ex-delta-reign-dlr-029-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "MaRo Shop::15086487077240": {
+      "title": "Pokémon - 30th Celebration - Booster Pack EN",
+      "available": true,
+      "lang": "EN",
+      "url": "https://www.maro-shop.ch/products/pokemon-30th-celebration-booster-pack-en",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16231766819198": {
+      "title": "Pokémon: Pikachu – 30th Celebration (30C 027) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30th-celebration-30c-027-englisch-einzelkarte",
       "cat": "set_other"
     }
   },
@@ -9370,7 +9384,8 @@
     "<24ec5ca348f04d19acb11243f97278ab@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<5bf658c283b34beaab21a636e20406d7@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<9d16e609897c4bc79564b77083fbfbb2@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
-    "<f191a70bdb5b491b9789966579a7e5e3@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
+    "<f191a70bdb5b491b9789966579a7e5e3@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<d9d0705c04134bf8ac225b2898031cf3@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
   ],
   "mail_initialized": true
 }
