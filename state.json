@@ -458,14 +458,14 @@
     },
     "Pokécado::10939229307222": {
       "title": "Pokémon 30th Celebration Tech Sticker Collection (DE)",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://www.pokecado.ch/products/pokemon-30th-anniversary-tech-sticker-collection-de",
       "cat": "set_other"
     },
     "Pokécado::10939227799894": {
       "title": "Pokémon 30th Celebration Tech Sticker Collection (EN)",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.pokecado.ch/products/pokemon-30th-anniversary-tech-sticker-collection-en",
       "cat": "set_other"
@@ -549,7 +549,7 @@
     },
     "Pokécado::10925645300054": {
       "title": "Pokémon 30th Celebration Booster Bundle (EN)",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.pokecado.ch/products/pokemon-30th-celebration-booster-bundle-en",
       "cat": "set_other"
@@ -633,7 +633,7 @@
     },
     "AmazinGames::7987072925771": {
       "title": "Pokémon 30th Celebration Elite Trainer Box -EN-",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://amazingames.ch/products/pokemon-30th-celebration-elite-trainer-box-en-per-collezionisti-9-buste",
       "cat": "target_etb"
@@ -703,7 +703,7 @@
     },
     "Outpost Brussels::15904441893198": {
       "title": "Pokémon · 30th Celebration - Espeon ex Battle Deck - EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://outpostbrussels.be/products/pokemon-30th-celebration-espeon-ex-battle-deck-en-s",
       "cat": "set_other"
@@ -731,7 +731,7 @@
     },
     "Outpost Brussels::15904442745166": {
       "title": "Pokémon · 30th Celebration - Ditto Premium Collection - EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://outpostbrussels.be/products/pokemon-30th-celebration-ditto-premium-collection-en-s",
       "cat": "set_other"
@@ -745,7 +745,7 @@
     },
     "Outpost Brussels::15904442319182": {
       "title": "Pokémon · 30th Celebration - Umbreon ex Battle Deck - EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://outpostbrussels.be/products/pokemon-30th-celebration-umbreon-ex-battle-deck-en-s",
       "cat": "set_other"
@@ -892,7 +892,7 @@
     },
     "Outpost Brussels::15904439370062": {
       "title": "Pokémon · 30e Anniversaire - Coffret Poster - FR",
-      "available": true,
+      "available": false,
       "lang": "FR",
       "url": "https://outpostbrussels.be/products/pokemon-30e-anniversaire-coffret-poster-fr-s",
       "cat": "set_other"
@@ -1116,7 +1116,7 @@
     },
     "Zadoys::15813126816127": {
       "title": "30th Celebration Mewtwo Figure Collection EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-mewtwo-figure-collection-englisch",
       "cat": "set_other"
@@ -1130,7 +1130,7 @@
     },
     "Zadoys::15813123735935": {
       "title": "30th Celebration Mew Figure Collection EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-mew-figure-collection-englisch",
       "cat": "set_other"
@@ -2922,7 +2922,7 @@
     },
     "Pikaversum::15867144110454": {
       "title": "Pokémon TCG: 30th Celebration Booster Bundle",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-booster-bundle",
       "cat": "set_other"
@@ -6905,7 +6905,7 @@
     },
     "Zadoys::16091817476479": {
       "title": "Pikachu & Zekrom GX 30C TEU33 DE",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://zadoys.ch/products/pikachu-zekrom-gx-30-jahre-teu33-deutsch",
       "cat": "set_other"
@@ -7402,7 +7402,7 @@
     },
     "Swiss Pokéshop::11567471821127": {
       "title": "Méga-Rayquaza‑ex 084/103 — Pokémon Règne Delta (ME06)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-084-mega-rayquaza-ex",
       "cat": "set_other"
@@ -7493,7 +7493,7 @@
     },
     "Swiss Pokéshop::11567471132999": {
       "title": "Azurill 115/103 — Pokémon Règne Delta (ME06)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-115-azurill",
       "cat": "set_other"
@@ -7591,7 +7591,7 @@
     },
     "Swiss Pokéshop::11567470608711": {
       "title": "Attrape-Pokémon 129/103 — Pokémon Règne Delta (ME06)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-129-attrape-pokemon",
       "cat": "set_other"
@@ -8722,6 +8722,41 @@
       "lang": "EN",
       "url": "https://tmsbricksshop.ch/products/pokemon-mega-malamar-ex-delta-reign-dlr-069-englisch-einzelkarte",
       "cat": "set_other"
+    },
+    "Pokecard Store::15586068889975": {
+      "title": "Pokémon 30th Celebration Battle Deck Espeon ex (EN)",
+      "available": true,
+      "lang": "EN",
+      "url": "https://pokecard.store/products/pokemon-30th-celebration-battle-deck-espeon-ex-en",
+      "cat": "set_other"
+    },
+    "Pokecard Store::15586070135159": {
+      "title": "Pokémon 30th Celebration Battle Deck Umbreon ex (EN)",
+      "available": true,
+      "lang": "EN",
+      "url": "https://pokecard.store/products/pokemon-30th-celebration-battle-deck-umbreon-ex-en",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16230128189822": {
+      "title": "Pokémon: Brutalanda-ex – 30 Jahre (30C 109) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-brutalanda-ex-30-jahre-30c-109-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16230126092670": {
+      "title": "Pokémon: Poképad – 30 Jahre (30C 126) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pokepad-30-jahre-30c-126-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16230124913022": {
+      "title": "Pokémon: Wishiwashi ex – Delta Reign (DLR 029) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-wishiwashi-ex-delta-reign-dlr-029-englisch-einzelkarte",
+      "cat": "set_other"
     }
   },
   "html": {
@@ -9077,7 +9112,7 @@
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Collection-EN": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Night-Collection-EN": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box": "out",
-    "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Collection": "out",
+    "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Collection": "in",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Night-Collection": "out",
     "MaRo Shop::https://www.maro-shop.ch/products/pokemon-30-jahre-top-trainer-box-ttb-de": "out",
     "MaRo Shop::https://www.maro-shop.ch/products/pokemon-30th-celebration-elite-trainer-box-etb-en": "out",
