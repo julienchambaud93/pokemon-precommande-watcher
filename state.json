@@ -4063,7 +4063,7 @@
     },
     "Zadoys::15909047796095": {
       "title": "Delta Reign Booster Bundle EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-delta-reign-booster-bundle-englisch",
       "cat": "set_other"
@@ -4280,7 +4280,7 @@
     },
     "Poke Swiss::16370654904707": {
       "title": "Pokémon - 2026 30th Celebrations - Morpeko",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-drattak-ex-copie",
       "cat": "set_other"
@@ -4826,7 +4826,7 @@
     },
     "Zadoys::16022222274943": {
       "title": "Pikachu 30C 041 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-30th-celebration-041-englisch",
       "cat": "set_other"
@@ -5106,7 +5106,7 @@
     },
     "Poke Swiss::16175133065603": {
       "title": "[Précommande] Pokémon 30th Celebration Ditto Premium Coll. FR/EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-ditto-premium-coll-fr-en",
       "cat": "set_other"
@@ -5967,7 +5967,7 @@
     },
     "Zaibatsu::11452214083926": {
       "title": "Pokémon |  30th Celebration | Elite Trainer Box + Battle Deck Set Bundle - EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zaibatsu.ch/products/pokemon-30th-celebration-destined-rivals-elite-trainer-box-bundle-en-02-10-2026-kopie",
       "cat": "target_etb"
@@ -6660,7 +6660,7 @@
     },
     "Pokereaves::10878505648475": {
       "title": "Pokémon ME06 Règne Delta  Booster Display - Français",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/pokemon-me06-delta-reign-booster-display-english-copia",
       "cat": "set_other"
@@ -8172,7 +8172,7 @@
     },
     "Zadoys::16117214249343": {
       "title": "30th Celebration Nacht + Mega Glurak X Ultra Premium Kollektion DE",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://zadoys.ch/products/pokemon-30th-celebration-nacht-mega-glurak-x-ultra-premium-kollektion-deutsch",
       "cat": "target_upc"
@@ -8599,7 +8599,7 @@
     },
     "Zadoys::16127017648511": {
       "title": "Mew ex 30C 066 DE",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://zadoys.ch/products/mew-ex-30-jahre-066-deutsch",
       "cat": "set_other"
@@ -8634,7 +8634,7 @@
     },
     "Poke Swiss::16459704893827": {
       "title": "Pokémon -  30th Celebration EN - Booster",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/pokemon-30th-celebration-en-booster",
       "cat": "set_other"
@@ -8770,6 +8770,62 @@
       "available": false,
       "lang": "EN",
       "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30th-celebration-30c-027-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "Detsuki::15978083221848": {
+      "title": "Pokémon 30th Celebration Battle Deck",
+      "available": true,
+      "lang": "?",
+      "url": "https://detsuki.ch/products/pokemon-30th-celebration-battle-deck",
+      "cat": "set_other"
+    },
+    "Detsuki::15924779188568": {
+      "title": "Pokémon 30th Celebration Tech Sticker Collection Set",
+      "available": true,
+      "lang": "?",
+      "url": "https://detsuki.ch/products/pokemon-30th-celebration-tech-sticker-collection",
+      "cat": "set_other"
+    },
+    "Detsuki::15978060382552": {
+      "title": "Pokémon 30th Celebration Mini Tin",
+      "available": true,
+      "lang": "?",
+      "url": "https://detsuki.ch/products/pokemon-30th-celebration-mini-tin",
+      "cat": "set_other"
+    },
+    "Detsuki::15978046718296": {
+      "title": "Pokémon 30th Celebration Booster Bundle",
+      "available": true,
+      "lang": "?",
+      "url": "https://detsuki.ch/products/pokemon-30th-celebration-booster-bundle",
+      "cat": "set_other"
+    },
+    "Detsuki::15919418311000": {
+      "title": "Pokémon 30th Celebration 2-Pack Blister",
+      "available": true,
+      "lang": "?",
+      "url": "https://detsuki.ch/products/pokemon-30th-celebration-2-pack-blister",
+      "cat": "set_other"
+    },
+    "Detsuki::15924719026520": {
+      "title": "Pokémon 30th Celebration Poster Collection",
+      "available": true,
+      "lang": "?",
+      "url": "https://detsuki.ch/products/pokemon-30th-celebration-poster-collection",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16234284417406": {
+      "title": "Pokémon: Enamorus – Delta Reign (DLR 110) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-enamorus-delta-reign-dlr-110-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16234281304446": {
+      "title": "Pokémon: Brutalanda-ex – 30 Jahre (30C 156) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-brutalanda-ex-30-jahre-30c-156-deutsch-einzelkarte",
       "cat": "set_other"
     }
   },
@@ -9385,7 +9441,8 @@
     "<5bf658c283b34beaab21a636e20406d7@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<9d16e609897c4bc79564b77083fbfbb2@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<f191a70bdb5b491b9789966579a7e5e3@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
-    "<d9d0705c04134bf8ac225b2898031cf3@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
+    "<d9d0705c04134bf8ac225b2898031cf3@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<8081310d97bd4b75a89d04a9d2e9350e@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
   ],
   "mail_initialized": true
 }
