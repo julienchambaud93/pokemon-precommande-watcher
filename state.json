@@ -2796,7 +2796,7 @@
     },
     "Cardmaniac::8685453639855": {
       "title": "Pokémon TCG - Ordner-Kollektion 30 Jahre",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-ordner-kollektion-30-jahre",
       "cat": "set_other"
@@ -5946,7 +5946,7 @@
     },
     "Zadoys::16066537455999": {
       "title": "Pikachu 30C 028 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-30th-celebration-028-englisch",
       "cat": "set_other"
@@ -8809,7 +8809,7 @@
     },
     "Detsuki::15924719026520": {
       "title": "Pokémon 30th Celebration Poster Collection",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-celebration-poster-collection",
       "cat": "set_other"
@@ -9104,7 +9104,7 @@
     "Coop::https://www.coop.ch/fr/search/?text=30th%20celebration": []
   },
   "hb": {
-    "minuit": "2026-11-29",
+    "minuit": "2026-12-06",
     "midi": "2026-11-30"
   },
   "seeded_sites": [
