@@ -549,7 +549,7 @@
     },
     "Pokécado::10925645300054": {
       "title": "Pokémon 30th Celebration Booster Bundle (EN)",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://www.pokecado.ch/products/pokemon-30th-celebration-booster-bundle-en",
       "cat": "set_other"
@@ -1543,7 +1543,7 @@
     },
     "Poke Swiss::16175424635267": {
       "title": "[Précommande] Pokémon 30th Celebration ex Box FR/EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-ex-box-fr-en",
       "cat": "set_other"
@@ -2754,7 +2754,7 @@
     },
     "Cardmaniac::8686140424367": {
       "title": "Pokémon TCG – Tech-Sticker-Kollektion 30 Jahre – Lucario",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-tech-sticker-kollektion-30-jahre-lucario",
       "cat": "set_other"
@@ -8826,6 +8826,20 @@
       "available": false,
       "lang": "DE",
       "url": "https://tmsbricksshop.ch/products/pokemon-brutalanda-ex-30-jahre-30c-156-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "Pikaversum::16064116195702": {
+      "title": "Talonflame ex [DLR - 088/103]",
+      "available": true,
+      "lang": "EN",
+      "url": "https://pikaversum.ch/products/talonflame-ex-088-103-dlr-088-103",
+      "cat": "set_other"
+    },
+    "Pikaversum::16064115999094": {
+      "title": "Mega Malamar ex [DLR - 069/103]",
+      "available": true,
+      "lang": "EN",
+      "url": "https://pikaversum.ch/products/mega-malamar-ex-069-103-dlr-069-103",
       "cat": "set_other"
     }
   },
