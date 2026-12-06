@@ -1284,7 +1284,7 @@
     },
     "Zadoys::15773658579327": {
       "title": "30th Celebration Sylveon ex Tin EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-sylveon-ex-tin-englsich",
       "cat": "set_other"
@@ -1417,7 +1417,7 @@
     },
     "Pokereaves::10618874233179": {
       "title": "Pre-order Pokemon 30th anniversary Booster Bundle - ENGLISH",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/pre-order-pokemon-30th-anniversary-booster-bundle-english",
       "cat": "set_other"
@@ -1697,7 +1697,7 @@
     },
     "Pokereaves::10633883124059": {
       "title": "Pre-order 1x Pokemon mini tin display 30th anniversary - ENGLISH",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/pre-order-1x-pokemon-mini-tin-display-30th-anniversary-english",
       "cat": "set_other"
@@ -6387,7 +6387,7 @@
     },
     "Pikaversum::16004702896502": {
       "title": "Hisuian Zorua [30C - 122/128]",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/hisuian-zorua-122-128-30c-122-128",
       "cat": "set_other"
