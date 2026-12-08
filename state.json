@@ -143,7 +143,7 @@
     },
     "LaschoCards::11393555562837": {
       "title": "Pokémon TCG - 30th Celebration Elite Trainer Box ETB",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://laschocards.ch/products/pokemon-tcg-30th-celebration-elite-trainer-box-etb",
       "cat": "target_etb"
@@ -710,7 +710,7 @@
     },
     "Outpost Brussels::15904441663822": {
       "title": "Pokémon · 30e Anniversaire - Deck de Combat Mentali-ex - FR",
-      "available": true,
+      "available": false,
       "lang": "FR",
       "url": "https://outpostbrussels.be/products/pokemon-30e-anniversaire-deck-de-combat-mentali-ex-fr-s",
       "cat": "set_other"
@@ -1403,7 +1403,7 @@
     },
     "Zadoys::15773516988799": {
       "title": "30th Celebration Mini Tin EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-mini-tin-englisch",
       "cat": "set_other"
@@ -2943,7 +2943,7 @@
     },
     "PikaStore::15863714447734": {
       "title": "🟣[PRÉCO] Pokémon (EN) - Bundle de 6 boosters - ME05.5 30e Anniversaire",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://www.pikastore.ch/products/preco-pokemon-en-bundle-de-6-boosters-me05-5-30e-anniversaire",
       "cat": "set_other"
@@ -3272,7 +3272,7 @@
     },
     "LaschoCards::11618649571669": {
       "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://laschocards.ch/products/pokemon-tcg-30th-celebration-ultra-premium-collection",
       "cat": "target_upc"
@@ -6212,14 +6212,14 @@
     },
     "Pikaversum::16004704829814": {
       "title": "Zorua [30C - 095/128]",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/zorua-30c-095-128",
       "cat": "set_other"
     },
     "Pikaversum::16004704764278": {
       "title": "Cherrim [30C - 007/128]",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/cherrim-30c-007-128",
       "cat": "set_other"
@@ -8165,7 +8165,7 @@
     },
     "Pikaversum::16045432963446": {
       "title": "Raikou ex [DLR - 033/103]",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/raikou-ex-033-103-dlr-033-103",
       "cat": "set_other"
@@ -8830,7 +8830,7 @@
     },
     "Pikaversum::16064116195702": {
       "title": "Talonflame ex [DLR - 088/103]",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/talonflame-ex-088-103-dlr-088-103",
       "cat": "set_other"
@@ -8840,6 +8840,27 @@
       "available": true,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/mega-malamar-ex-069-103-dlr-069-103",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16238148649342": {
+      "title": "Pokémon: Moltres – 30th Celebration (m6a 105) – Einzelkarte",
+      "available": false,
+      "lang": "?",
+      "url": "https://tmsbricksshop.ch/products/pokemon-moltres-30th-celebration-m6a-105-koreanisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16238148452734": {
+      "title": "Pokémon: Gholdengo – 30th Celebration (m6a 118) – Einzelkarte",
+      "available": false,
+      "lang": "?",
+      "url": "https://tmsbricksshop.ch/products/pokemon-gholdengo-30th-celebration-m6a-118-koreanisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16238148190590": {
+      "title": "Pokémon: Meowth – 30th Celebration (m6a 120) – Einzelkarte",
+      "available": false,
+      "lang": "?",
+      "url": "https://tmsbricksshop.ch/products/pokemon-meowth-30th-celebration-m6a-120-koreanisch-einzelkarte",
       "cat": "set_other"
     }
   },
@@ -9201,7 +9222,7 @@
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Collection-EN": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Night-Collection-EN": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box": "in",
-    "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Collection": "in",
+    "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Collection": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Night-Collection": "out",
     "MaRo Shop::https://www.maro-shop.ch/products/pokemon-30-jahre-top-trainer-box-ttb-de": "out",
     "MaRo Shop::https://www.maro-shop.ch/products/pokemon-30th-celebration-elite-trainer-box-etb-en": "out",
