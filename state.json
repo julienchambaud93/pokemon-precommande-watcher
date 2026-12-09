@@ -1130,7 +1130,7 @@
     },
     "Zadoys::15813123735935": {
       "title": "30th Celebration Mew Figure Collection EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-mew-figure-collection-englisch",
       "cat": "set_other"
@@ -1291,7 +1291,7 @@
     },
     "Zadoys::15773649863039": {
       "title": "30th Celebration Greninja ex Tin EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-greninja-ex-tin-englisch",
       "cat": "set_other"
@@ -3965,7 +3965,7 @@
     },
     "Poke Swiss::16364065554819": {
       "title": "Pokémon - 2026 30th Celebrations - Ekaiser",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-ekaiser",
       "cat": "set_other"
@@ -4217,7 +4217,7 @@
     },
     "Poke Swiss::16370695700867": {
       "title": "Pokémon - 2026 30th Celebrations - Baudrive",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-baudrive",
       "cat": "set_other"
@@ -4700,14 +4700,14 @@
     },
     "Poke Swiss::16391306543491": {
       "title": "Pokémon - 2026 30th Celebrations -  Mewtwo ex",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-mewtwo-ex",
       "cat": "set_other"
     },
     "Poke Swiss::16391304905091": {
       "title": "Pokémon - 2026 30th Celebrations -  Nymphali ex",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-nymphali-ex",
       "cat": "set_other"
@@ -4777,7 +4777,7 @@
     },
     "Poke Swiss::16391340360067": {
       "title": "Pokémon - 2026 30th Celebrations - Darkrai & Cresselia Légende",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-darkrai-cresselia-legende",
       "cat": "set_other"
@@ -5119,7 +5119,7 @@
       "cat": "set_other"
     },
     "Poke Swiss::16175140372867": {
-      "title": "[Précommande] Pokémon 30th Celebration Ultra Premium Collection FR/EN",
+      "title": "Pokémon 30th Celebration Ultra Premium Collection FR/EN",
       "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-ultra-premium-collection-fr-en",
@@ -7808,7 +7808,7 @@
     },
     "Pikaversum::16033499840886": {
       "title": "Pokémon-Sammelkartenspiel Bundle: Figuren-Kollektion 30 Jahre Mew + Figuren-Kollektion 30 Jahre Mewtu (Deutsch)",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://pikaversum.ch/products/pokemon-sammelkartenspiel-bundle-figuren-kollektion-30-jahre-mew-mewtu-deutsch",
       "cat": "set_other"
@@ -8634,7 +8634,7 @@
     },
     "Poke Swiss::16459704893827": {
       "title": "Pokémon -  30th Celebration EN - Booster",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/pokemon-30th-celebration-en-booster",
       "cat": "set_other"
@@ -8903,6 +8903,20 @@
       "available": false,
       "lang": "?",
       "url": "https://tmsbricksshop.ch/products/pokemon-lapras-30th-celebration-30c-131-chinesisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16242371133822": {
+      "title": "Pokémon: Mega Golurk ex – Delta Reign (DLR 122) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-mega-golurk-ex-delta-reign-dlr-122-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16242371035518": {
+      "title": "Pokémon: Zinnia's Trust – Delta Reign (DLR 131) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-zinnia-s-trust-delta-reign-dlr-131-englisch-einzelkarte",
       "cat": "set_other"
     }
   },
@@ -9186,7 +9200,7 @@
     "Smyths Toys CH::https://www.smythstoys.com": []
   },
   "hb": {
-    "minuit": "2026-12-09",
+    "minuit": "2026-12-10",
     "midi": "2026-11-30"
   },
   "seeded_sites": [
@@ -9528,7 +9542,11 @@
     "<9d16e609897c4bc79564b77083fbfbb2@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<f191a70bdb5b491b9789966579a7e5e3@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<d9d0705c04134bf8ac225b2898031cf3@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
-    "<8081310d97bd4b75a89d04a9d2e9350e@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
+    "<8081310d97bd4b75a89d04a9d2e9350e@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<d6a26243250a40bbb12cca8f32a42bd8@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<8abe17e498be4e47b3bd67c78f55d872@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<3cb037d2b8324084880406bd7a89c818@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<ef2834988c9b4de98dc924a65184139d@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
   ],
   "mail_initialized": true
 }
