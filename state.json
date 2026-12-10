@@ -1375,14 +1375,14 @@
     },
     "Zadoys::15773580689791": {
       "title": "30th Celebration Booster Bundle DE",
-      "available": false,
+      "available": true,
       "lang": "DE",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-booster-bundle-deutsch",
       "cat": "set_other"
     },
     "Zadoys::15773575643519": {
       "title": "30th Celebration Booster Bundle EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-booster-bundle-englisch",
       "cat": "set_other"
@@ -2565,7 +2565,7 @@
     },
     "Poke Swiss::16175117664643": {
       "title": "[Précommande] Pokémon 30th Celebration Battle Deck FR/EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-battle-deck-fr-en",
       "cat": "set_other"
@@ -3923,7 +3923,7 @@
     },
     "Poke Swiss::16364090655107": {
       "title": "Pokémon - 2026 30th Celebrations -  Mew ex",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-mew-ex",
       "cat": "set_other"
@@ -6730,7 +6730,7 @@
     },
     "Pokereaves::10886462144859": {
       "title": "Pokemon Mega 30th anniversary Ultra Premium Collection - French",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/pre-order-1x-pokemon-mega-30th-anniversary-ultra-or-special-premium-collection-english-copy",
       "cat": "target_upc"
@@ -8634,7 +8634,7 @@
     },
     "Poke Swiss::16459704893827": {
       "title": "Pokémon -  30th Celebration EN - Booster",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/pokemon-30th-celebration-en-booster",
       "cat": "set_other"
@@ -8917,6 +8917,20 @@
       "available": false,
       "lang": "EN",
       "url": "https://tmsbricksshop.ch/products/pokemon-zinnia-s-trust-delta-reign-dlr-131-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "Zadoys::16155448181119": {
+      "title": "Mega Rayquaza ex DLR 138 DE",
+      "available": true,
+      "lang": "DE",
+      "url": "https://zadoys.ch/products/mega-rayquaza-ex-delta-herrschaft-138-deutsch",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16244055900542": {
+      "title": "Pokémon: Lapras – 30th Celebration Simplified Chinese (30thC 106) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-lapras-30th-celebration-simplified-chinese-30thc-106-englisch-einzelkarte",
       "cat": "set_other"
     }
   },
@@ -9201,7 +9215,7 @@
   },
   "hb": {
     "minuit": "2026-12-10",
-    "midi": "2026-11-30"
+    "midi": "2026-12-10"
   },
   "seeded_sites": [
     "Pokecard Store",
