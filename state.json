@@ -1963,7 +1963,7 @@
     },
     "MaRo Shop::15047248249208": {
       "title": "Pokémon - 30 Jahre - Ultra-Premium-Kollektion Tag DE",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://www.maro-shop.ch/products/pokemon-30-jahre-ultra-premium-kollektion-tag-de",
       "cat": "target_upc"
@@ -3272,7 +3272,7 @@
     },
     "LaschoCards::11618649571669": {
       "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://laschocards.ch/products/pokemon-tcg-30th-celebration-ultra-premium-collection",
       "cat": "target_upc"
@@ -3923,7 +3923,7 @@
     },
     "Poke Swiss::16364090655107": {
       "title": "Pokémon - 2026 30th Celebrations -  Mew ex",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-mew-ex",
       "cat": "set_other"
@@ -4217,7 +4217,7 @@
     },
     "Poke Swiss::16370695700867": {
       "title": "Pokémon - 2026 30th Celebrations - Baudrive",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-baudrive",
       "cat": "set_other"
@@ -4987,7 +4987,7 @@
     },
     "Pokecard Store::15575008805239": {
       "title": "Preorder Pokémon Delta Reign Booster Box (EN)",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://pokecard.store/products/preorder-pokemon-delta-reign-booster-box-en",
       "cat": "set_other"
@@ -6877,7 +6877,7 @@
     },
     "Pikaversum::16023523688822": {
       "title": "Pokémon TCG: 30th Celebration – Tech Sticker Collection Display (12 Stück) / EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-tech-sticker-collection-display-en",
       "cat": "set_other"
@@ -8932,6 +8932,27 @@
       "lang": "EN",
       "url": "https://tmsbricksshop.ch/products/pokemon-lapras-30th-celebration-simplified-chinese-30thc-106-englisch-einzelkarte",
       "cat": "set_other"
+    },
+    "Pokecard Store::15575008870775": {
+      "title": "Pokémon Delta Reign Elite Trainer Box (EN)",
+      "available": true,
+      "lang": "EN",
+      "url": "https://pokecard.store/products/preorder-pokemon-delta-reign-elite-trainer-box-en",
+      "cat": "target_etb"
+    },
+    "TMS Bricks Shop::16247851614590": {
+      "title": "Pokémon: Darkrai – Delta Reign (DLR 063) Reverse Holo – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-darkrai-delta-reign-dlr-063-reverse-holo-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16247851417982": {
+      "title": "Pokémon: Darkrai – Delta Reign (DLR 063) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-darkrai-delta-reign-dlr-063-englisch-einzelkarte",
+      "cat": "set_other"
     }
   },
   "html": {
@@ -9110,7 +9131,8 @@
     "La Guilde::https://www.la-guilde.ch/?s=30th+celebration&post_type=product": [],
     "Au Paradis du Jeu::https://auparadisdujeu.ch/?s=30th+celebration&post_type=product": [],
     "Les 400 Coups::https://www.400coups.ch/?s=30th+celebration&post_type=product": [
-      "elite trainer 30eme"
+      "elite trainer 30eme",
+      "ultra premium journee 30eme"
     ],
     "Korner Cash::https://kornercash.ch/?s=30th+celebration&post_type=product": [],
     "Jouets Davidson::https://www.jouetsdavidson.ch/?s=30th+celebration&post_type=product": [],
@@ -9371,7 +9393,8 @@
     "Toytans::https://www.toytans.ch/de/pokemon-einzelkarten/7465-pokemon-me055-30-jahre-pikachu-tag-upc-promo-de-5390368994932.html": "in",
     "Toytans::https://www.toytans.ch/de/pokemon-einzelkarten/7466-pokemon-me055-30-jahre-psiana-upc-promo-de-5390368994949.html": "in",
     "Toytans::https://www.toytans.ch/de/pokemon-einzelkarten/7467-pokemon-me055-30-jahre-pikachu-nacht-upc-promo-de-5390368994956.html": "in",
-    "Toytans::https://www.toytans.ch/de/pokemon-einzelkarten/7468-pokemon-me055-30-jahre-nachtara-upc-promo-de-5390368994963.html": "in"
+    "Toytans::https://www.toytans.ch/de/pokemon-einzelkarten/7468-pokemon-me055-30-jahre-nachtara-upc-promo-de-5390368994963.html": "in",
+    "Les 400 Coups::https://www.400coups.ch/pokemon-coffret-ultra-premium-journee-30eme-anniversaire.html": "out"
   },
   "mails_seen": [
     "<AM0PR10MB31395858FE206FE802B1F5EBE5A52@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
@@ -9560,7 +9583,11 @@
     "<d6a26243250a40bbb12cca8f32a42bd8@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<8abe17e498be4e47b3bd67c78f55d872@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<3cb037d2b8324084880406bd7a89c818@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
-    "<ef2834988c9b4de98dc924a65184139d@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
+    "<ef2834988c9b4de98dc924a65184139d@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<e109f41ffd9f4a08882a7abcead898e7@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>",
+    "<1aad38bc3aad4a58b4b238e65764296c@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>",
+    "<3b95466ca5e844638c892c72e88829cf@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>",
+    "<4745bf4b9e3f44e0920a6b401ba1f2f4@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>"
   ],
   "mail_initialized": true
 }
