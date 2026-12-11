@@ -2845,7 +2845,7 @@
     },
     "Zaibatsu::11226849935702": {
       "title": "Pokémon | 30th Celebration - 10x Booster Bundle Boxen | 02.10.26",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://zaibatsu.ch/products/pokemon-30th-celebration-10x-booster-bundle-boxen-02-10-26",
       "cat": "set_other"
@@ -3279,7 +3279,7 @@
     },
     "Zadoys::15894113583487": {
       "title": "Pokemon - 30th Celebration Booster EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-30th-celebration-booster-englisch",
       "cat": "set_other"
@@ -3923,14 +3923,14 @@
     },
     "Poke Swiss::16364090655107": {
       "title": "Pokémon - 2026 30th Celebrations -  Mew ex",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-mew-ex",
       "cat": "set_other"
     },
     "Poke Swiss::16364087280003": {
       "title": "Pokémon - 2026 30th Celebrations -  Miaouss",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-miaouss",
       "cat": "set_other"
@@ -3965,7 +3965,7 @@
     },
     "Poke Swiss::16364065554819": {
       "title": "Pokémon - 2026 30th Celebrations - Ekaiser",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-ekaiser",
       "cat": "set_other"
@@ -4238,7 +4238,7 @@
     },
     "Poke Swiss::16370679513475": {
       "title": "Pokémon - 2026 30th Celebrations - Tyranocif Obscur",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-tyranocif-obscur",
       "cat": "set_other"
@@ -6492,7 +6492,7 @@
     },
     "Pikaversum::16004702011766": {
       "title": "Dialga [30C - 103/128]",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/dialga-30c-103-128",
       "cat": "set_other"
@@ -6555,7 +6555,7 @@
     },
     "Pikaversum::16004674224502": {
       "title": "Emcee's Hype [DLR - 128/103]",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/emcee-s-hype-128-103-dlr-128-103",
       "cat": "set_other"
@@ -6590,7 +6590,7 @@
     },
     "Pikaversum::16004657774966": {
       "title": "Pokemon Catcher (German) [DLR - 129/103]",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://pikaversum.ch/products/pokemon-catcher-dlr-129-103",
       "cat": "set_other"
