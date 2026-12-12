@@ -1998,7 +1998,7 @@
     },
     "Pikaversum::15840211698038": {
       "title": "Pokémon TCG: 30th Celebration Pokémon ex Tin",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-pokemon-ex-tin",
       "cat": "set_other"
@@ -6877,7 +6877,7 @@
     },
     "Pikaversum::16023523688822": {
       "title": "Pokémon TCG: 30th Celebration – Tech Sticker Collection Display (12 Stück) / EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-tech-sticker-collection-display-en",
       "cat": "set_other"
@@ -9237,7 +9237,7 @@
   },
   "hb": {
     "minuit": "2026-12-10",
-    "midi": "2026-12-10"
+    "midi": "2026-12-12"
   },
   "seeded_sites": [
     "Pokecard Store",
