@@ -794,7 +794,7 @@
     },
     "Outpost Brussels::15904444121422": {
       "title": "Pokémon · 30e Anniversaire - Coffret Figurine Mewtwo - FR",
-      "available": false,
+      "available": true,
       "lang": "FR",
       "url": "https://outpostbrussels.be/products/pokemon-30e-anniversaire-coffret-figurine-mewtwo-fr-s",
       "cat": "set_other"
@@ -808,7 +808,7 @@
     },
     "Outpost Brussels::15904443924814": {
       "title": "Pokémon · 30e Anniversaire - Coffret Figurine Mew - FR",
-      "available": false,
+      "available": true,
       "lang": "FR",
       "url": "https://outpostbrussels.be/products/pokemon-30e-anniversaire-coffret-figurine-mew-fr-s",
       "cat": "set_other"
@@ -892,7 +892,7 @@
     },
     "Outpost Brussels::15904439370062": {
       "title": "Pokémon · 30e Anniversaire - Coffret Poster - FR",
-      "available": false,
+      "available": true,
       "lang": "FR",
       "url": "https://outpostbrussels.be/products/pokemon-30e-anniversaire-coffret-poster-fr-s",
       "cat": "set_other"
@@ -948,7 +948,7 @@
     },
     "MaRo Shop::15038249927032": {
       "title": "Pokémon - 30th Celebration - Binder Collection EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.maro-shop.ch/products/pokemon-30th-celebration-binder-collection-en",
       "cat": "set_other"
@@ -969,14 +969,14 @@
     },
     "MaRo Shop::15038249140600": {
       "title": "Pokémon - 30th Celebration - Tech Sticker Collection EN (1 St. zufällige Auswahl)",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.maro-shop.ch/products/pokemon-30th-celebration-tech-sticker-collection-en-1-st-zufallige-auswahl",
       "cat": "set_other"
     },
     "MaRo Shop::15038247862648": {
       "title": "Pokémon - 30th Celebration - Elite Trainer Box ETB EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.maro-shop.ch/products/pokemon-30th-celebration-elite-trainer-box-etb-en",
       "cat": "target_etb"
@@ -1970,7 +1970,7 @@
     },
     "MaRo Shop::15047248281976": {
       "title": "Pokémon - 30th Celebration - Ultra-Premium Collection Night -EN-",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.maro-shop.ch/products/pokemon-30th-celebration-ultra-premium-collection-night-en",
       "cat": "target_upc"
@@ -2495,7 +2495,7 @@
     },
     "Poke Swiss::16175351497091": {
       "title": "[Précommande] Pokémon 30th Celebration Binder Collection FR/EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-binder-collection-fr-en",
       "cat": "set_other"
@@ -8760,7 +8760,7 @@
     },
     "MaRo Shop::15086487077240": {
       "title": "Pokémon - 30th Celebration - Booster Pack EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.maro-shop.ch/products/pokemon-30th-celebration-booster-pack-en",
       "cat": "set_other"
@@ -9254,6 +9254,104 @@
       "lang": "EN",
       "url": "https://tmsbricksshop.ch/products/pokemon-tropius-30th-celebration-30c-005-englisch-einzelkarte",
       "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251349500286": {
+      "title": "Pokémon: Kommo-o – 30th Celebration Simplified Chinese (30thC 119) – Einzelkarte",
+      "available": false,
+      "lang": "?",
+      "url": "https://tmsbricksshop.ch/products/pokemon-kommo-o-30th-celebration-simplified-chinese-30thc-119-chinesisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251223048574": {
+      "title": "Pokémon: Pikachu – 30 Jahre (30C 044) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30-jahre-30c-044-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251223015806": {
+      "title": "Pokémon: Pikachu – 30 Jahre (30C 025) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30-jahre-30c-025-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251222983038": {
+      "title": "Pokémon: Pikachu – 30 Jahre (30C 041) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30-jahre-30c-041-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251222950270": {
+      "title": "Pokémon: Pikachu – 30 Jahre (30C 037) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30-jahre-30c-037-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251222917502": {
+      "title": "Pokémon: Pikachu – 30 Jahre (30C 031) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30-jahre-30c-031-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251222884734": {
+      "title": "Pokémon: Pikachu – 30th Celebration (30C 048) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30th-celebration-30c-048-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251222851966": {
+      "title": "Pokémon: Pikachu – 30 Jahre (30C 032) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30-jahre-30c-032-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251222819198": {
+      "title": "Pokémon: Pikachu – 30 Jahre (30C 043) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30-jahre-30c-043-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251222786430": {
+      "title": "Pokémon: Pikachu – 30 Jahre (30C 023) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30-jahre-30c-023-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251222753662": {
+      "title": "Pokémon: Pikachu – 30 Jahre (30C 050) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30-jahre-30c-050-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251222688126": {
+      "title": "Pokémon: Pikachu – 30 Jahre (30C 029) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30-jahre-30c-029-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251222622590": {
+      "title": "Pokémon: Pikachu – 30 Jahre (30C 034) – Einzelkarte",
+      "available": false,
+      "lang": "DE",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-30-jahre-30c-034-deutsch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16251211743614": {
+      "title": "Pokémon: Rayquaza EX – 30th Celebration (30C DRX 85) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-rayquaza-ex-30th-celebration-30c-drx-85-englisch-einzelkarte",
+      "cat": "set_other"
     }
   },
   "html": {
@@ -9614,7 +9712,7 @@
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box-EN": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Collection-EN": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Night-Collection-EN": "out",
-    "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box": "in",
+    "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Collection": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Night-Collection": "out",
     "MaRo Shop::https://www.maro-shop.ch/products/pokemon-30-jahre-top-trainer-box-ttb-de": "out",
