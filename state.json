@@ -717,7 +717,7 @@
     },
     "Outpost Brussels::15904441467214": {
       "title": "Pokémon · 30th Celebration - Mini Tin - EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://outpostbrussels.be/products/pokemon-30th-celebration-mini-tin-en-s",
       "cat": "set_other"
@@ -822,7 +822,7 @@
     },
     "Outpost Brussels::15904437829966": {
       "title": "Pokémon · 30e Anniversaire - Pack Autocollant Réajustable Lucario - FR",
-      "available": true,
+      "available": false,
       "lang": "FR",
       "url": "https://outpostbrussels.be/products/pokemon-30e-anniversaire-pack-autocollant-reajustable-lucario-fr-s",
       "cat": "set_other"
@@ -864,7 +864,7 @@
     },
     "Outpost Brussels::15904438419790": {
       "title": "Pokémon · 30e Anniversaire - Pack Autocollant Réajustable Noadkoko d'Alola - FR",
-      "available": true,
+      "available": false,
       "lang": "FR",
       "url": "https://outpostbrussels.be/products/pokemon-30e-anniversaire-pack-autocollant-reajustable-noadkoko-dalola-fr-s",
       "cat": "set_other"
@@ -1046,7 +1046,7 @@
     },
     "MaRo Shop::15038199562616": {
       "title": "Pokémon - 30th Celebration - Booster Bundle EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.maro-shop.ch/products/pokemon-30th-celebration-booster-bundle-en",
       "cat": "set_other"
@@ -2747,21 +2747,21 @@
     },
     "Cardmaniac::8686144520367": {
       "title": "Pokémon TCG – Tech-Sticker-Kollektion 30 Jahre – Alola-Kokowei",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-tech-sticker-kollektion-30-jahre-alola-kokowei",
       "cat": "set_other"
     },
     "Cardmaniac::8686140424367": {
       "title": "Pokémon TCG – Tech-Sticker-Kollektion 30 Jahre – Lucario",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-tech-sticker-kollektion-30-jahre-lucario",
       "cat": "set_other"
     },
     "Cardmaniac::8686136623279": {
       "title": "Pokémon TCG – Poster-Kollektion 30 Jahre",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-poster-kollektion-30-jahre",
       "cat": "set_other"
@@ -2922,7 +2922,7 @@
     },
     "Pikaversum::15867144110454": {
       "title": "Pokémon TCG: 30th Celebration Booster Bundle",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-booster-bundle",
       "cat": "set_other"
@@ -3489,14 +3489,14 @@
     },
     "Cardmaniac::10314782507183": {
       "title": "Pokémon TCG – Mini-Tin-Box 30 Jahre",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-mini-tin-box-30-jahre",
       "cat": "set_other"
     },
     "Cardmaniac::10314754228399": {
       "title": "Pokémon TCG – Boosterbundle 30 Jahre",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-boosterbundle-30-jahre",
       "cat": "set_other"
@@ -3552,7 +3552,7 @@
     },
     "Pokecard Store::15560724152695": {
       "title": "Pokémon 30th Celebration (M6a) Booster Box (CN)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://pokecard.store/products/pokemon-30th-celebration-m6a-booster-box-cn",
       "cat": "set_other"
@@ -4511,7 +4511,7 @@
     },
     "PokeFaust::15494469190007": {
       "title": "Pokémon ME06 Delta Reign Elite Trainer Box",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://pokefaust.com/products/pokemon-me06-delta-reign-elite-trainer-box",
       "cat": "target_etb"
@@ -5463,7 +5463,7 @@
     },
     "Zadoys::16049360241023": {
       "title": "30th Celebration Booster Box Simplified Chinese",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://zadoys.ch/products/pokemon-30th-celebration-booster-box-simplified-chinese",
       "cat": "set_other"
@@ -5631,7 +5631,7 @@
     },
     "Zadoys::16059045773695": {
       "title": "Growing [G] Energy DLR 133 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/growing-g-energy-delta-reign-133-englisch",
       "cat": "set_other"
@@ -5659,7 +5659,7 @@
     },
     "Zadoys::16059033256319": {
       "title": "Mega Golurk ex DLR 047 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/mega-golurk-ex-delta-reign-047-englisch",
       "cat": "set_other"
@@ -6751,7 +6751,7 @@
     },
     "Pokereaves::10886328844635": {
       "title": "Pokemon Mega 30th anniversary Top Trainer Box (ETB) - German",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/pokemon-mega-30th-anniversary-elite-trainer-box-etb-german",
       "cat": "target_etb"
@@ -7360,7 +7360,7 @@
     },
     "Swiss Pokéshop::11567472116039": {
       "title": "Motisma Chaleur‑ex 023/103 — Pokémon Règne Delta (ME06)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-023-motisma-chaleur-ex",
       "cat": "set_other"
@@ -7437,7 +7437,7 @@
     },
     "Swiss Pokéshop::11567471460679": {
       "title": "Maganon 107/103 — Pokémon Règne Delta (ME06)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-107-maganon",
       "cat": "set_other"
@@ -7479,7 +7479,7 @@
     },
     "Swiss Pokéshop::11567471198535": {
       "title": "Sepiatop 113/103 — Pokémon Règne Delta (ME06)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-me06-113-sepiatop",
       "cat": "set_other"
@@ -9362,7 +9362,7 @@
     },
     "Zadoys::16164032676223": {
       "title": "Enamorus DLR 110 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/enamorus-delta-reign-110-englisch",
       "cat": "set_other"
@@ -9372,6 +9372,13 @@
       "available": false,
       "lang": "DE",
       "url": "https://tmsbricksshop.ch/products/pokemon-krokel-ex-30-jahre-30c-147-deutsch-einzelkarte-blue-tower-kmg",
+      "cat": "set_other"
+    },
+    "Zadoys::16165234803071": {
+      "title": "30th Celebration Booster DE",
+      "available": false,
+      "lang": "DE",
+      "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-booster-deutsch",
       "cat": "set_other"
     }
   },
@@ -9656,7 +9663,7 @@
     "Smyths Toys CH::https://www.smythstoys.com": []
   },
   "hb": {
-    "minuit": "2026-12-10",
+    "minuit": "2026-12-16",
     "midi": "2026-12-12"
   },
   "seeded_sites": [
@@ -10009,7 +10016,10 @@
     "<3b95466ca5e844638c892c72e88829cf@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>",
     "<4745bf4b9e3f44e0920a6b401ba1f2f4@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>",
     "<635bc87e90d741a59b0d4af93d178291@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>",
-    "<ef50d59e442a4bb093bd7ae9ee1ee67b@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>"
+    "<ef50d59e442a4bb093bd7ae9ee1ee67b@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>",
+    "<7bc343190acb4e3589d9418c4024610c@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<ce974371530b47138f738f2e9bdb7b01@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<04909c44b7a3434faf1cab26fbf043e0@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
   ],
   "mail_initialized": true
 }
