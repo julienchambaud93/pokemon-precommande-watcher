@@ -2187,7 +2187,7 @@
     },
     "Pokereaves::10334437769563": {
       "title": "Pokemon Mega 30th anniversary Elite Trainer Box (ETB) - ENGLISH",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/pre-order-pokemon-mega-30th-anniversary-elite-trainer-box-etb-english",
       "cat": "target_etb"
@@ -8249,7 +8249,7 @@
     },
     "Pokereaves::10928076489051": {
       "title": "Pokemon Mega 30th anniversary Elite Trainer Box (ETB) - Français",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/pokemon-mega-30th-anniversary-elite-trainer-box-etb-francais",
       "cat": "target_etb"
@@ -9428,6 +9428,7 @@
       "30th celebration 3d upc",
       "30th celebration elite trainer",
       "30th celebration ultra premium",
+      "30th celebrations celebration ultra premium",
       "ultra premium collection day von pokemon tcg 30th"
     ],
     "Amazing Toys::https://amazingtoys.ch/Pre-Order/?immediately-available=1": [
@@ -9828,7 +9829,13 @@
     "Cardmaniac::https://cardmaniac.ch/products/pokemon-tcg-ultra-premium-kollektion-30-jahre-tag": "out",
     "PokeFaust::https://pokefaust.com/fr/products/black-friday-the-wand-company-pokeball-pokemon-30th-celebration-etb-en": "out",
     "PokeFaust::https://pokefaust.com/fr/products/pokemon-tcg-30th-celebration-ultra-premium-collection-day-edition-kopie": "out",
-    "PokeFaust::https://pokefaust.com/fr/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-edition-kopie": "out"
+    "PokeFaust::https://pokefaust.com/fr/products/pokemon-tcg-30th-celebration-ultra-premium-collection-night-edition-kopie": "out",
+    "Amazing Toys::https://amazingtoys.ch/Pokemon-30th-Celebration-Ultra-Premium-Collection-Day-Deck-Box": "out",
+    "Amazing Toys::https://amazingtoys.ch/Pokemon-30th-Celebration-Ultra-Premium-Collection-Day-Playmat": "out",
+    "Amazing Toys::https://amazingtoys.ch/Pokemon-30th-Celebration-Ultra-Premium-Collection-Day-Sleeves-65": "out",
+    "Amazing Toys::https://amazingtoys.ch/Pokemon-30th-Celebration-Ultra-Premium-Collection-Night-Deck-Box": "out",
+    "Amazing Toys::https://amazingtoys.ch/Pokemon-30th-Celebration-Ultra-Premium-Collection-Night-Playmat": "out",
+    "Amazing Toys::https://amazingtoys.ch/Pokemon-30th-Celebration-Ultra-Premium-Collection-Night-Sleeves-65": "out"
   },
   "mails_seen": [
     "<AM0PR10MB31395858FE206FE802B1F5EBE5A52@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
@@ -10026,7 +10033,8 @@
     "<ef50d59e442a4bb093bd7ae9ee1ee67b@DB8PR10MB3148.EURPRD10.PROD.OUTLOOK.COM>",
     "<7bc343190acb4e3589d9418c4024610c@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
     "<ce974371530b47138f738f2e9bdb7b01@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
-    "<04909c44b7a3434faf1cab26fbf043e0@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
+    "<04909c44b7a3434faf1cab26fbf043e0@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
+    "<de340ed4c7404c85873ebe180736537d@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>"
   ],
   "mail_initialized": true
 }
