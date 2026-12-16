@@ -1564,7 +1564,7 @@
     },
     "Poke Swiss::16174950482307": {
       "title": "Pokémon - 30th Celebration Elite Trainer Box - FR/EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-elite-trainer-box-fr-en",
       "cat": "target_etb"
@@ -1690,7 +1690,7 @@
     },
     "Pokereaves::10633854419291": {
       "title": "Pre-order 1x Pokemon Tech sticker COLLECTION 30th anniversary - ENGLISH",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/pre-order-pokemon-tech-sticker-collection-30th-anniversary-english-copia",
       "cat": "set_other"
@@ -2551,7 +2551,7 @@
     },
     "Pokereaves::10678953410907": {
       "title": "Pokémon 30th Anniversaire Bundle - Français",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/pokemon-30th-anniversaire-bundle-francais",
       "cat": "set_other"
@@ -2579,7 +2579,7 @@
     },
     "Poke Swiss::16174970896771": {
       "title": "Pokémon - 30th Celebration Booster Bundle - FR/EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-booster-bundle-fr-en",
       "cat": "target_etb"
@@ -2803,7 +2803,7 @@
     },
     "Cardmaniac::8685435289775": {
       "title": "Pokémon TCG – Top-Trainer-Box 30 Jahre",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-top-trainer-box-30-jahre",
       "cat": "target_etb"
@@ -2922,7 +2922,7 @@
     },
     "Pikaversum::15867144110454": {
       "title": "Pokémon TCG: 30th Celebration Booster Bundle",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-booster-bundle",
       "cat": "set_other"
@@ -3993,7 +3993,7 @@
     },
     "Poke Swiss::16364056379779": {
       "title": "Pokémon - 2026 30th Celebrations - Noctali ex",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-noctali-ex",
       "cat": "set_other"
@@ -4322,7 +4322,7 @@
     },
     "Poke Swiss::16370604835203": {
       "title": "Pokémon - 2026 30th Celebrations - Baggiguane",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-baggiguane",
       "cat": "set_other"
@@ -4525,7 +4525,7 @@
     },
     "Zadoys::16020645544319": {
       "title": "Lycanroc 30C 138 EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/lycanroc-30th-celebration-138-englisch",
       "cat": "set_other"
@@ -4539,7 +4539,7 @@
     },
     "Zadoys::16020636729727": {
       "title": "Zapdos 30C 133 EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/zapdos-30th-celebration-133-englisch",
       "cat": "set_other"
@@ -4560,14 +4560,14 @@
     },
     "Zadoys::16020559692159": {
       "title": "Mew ex 30C 066 EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/mew-ex-30th-celebration-066-englisch",
       "cat": "set_other"
     },
     "Zadoys::16020556743039": {
       "title": "Sylveon ex 30C 071 EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/sylveon-ex-30th-celebration-071-englisch",
       "cat": "set_other"
@@ -4588,7 +4588,7 @@
     },
     "Zadoys::16020545732991": {
       "title": "Gengar ex 30C 090 EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/gengar-ex-30th-celebration-090-englisch",
       "cat": "set_other"
@@ -4707,7 +4707,7 @@
     },
     "Poke Swiss::16391304905091": {
       "title": "Pokémon - 2026 30th Celebrations -  Nymphali ex",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-nymphali-ex",
       "cat": "set_other"
@@ -4819,7 +4819,7 @@
     },
     "Zadoys::16021990769023": {
       "title": "Pikachu 30C 023 EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-30th-celebration-023-englisch",
       "cat": "set_other"
@@ -4833,7 +4833,7 @@
     },
     "Zadoys::16022220538239": {
       "title": "Pikachu 30C 040 EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-30th-celebration-040-englisch",
       "cat": "set_other"
@@ -7010,7 +7010,7 @@
     },
     "Swiss Pokéshop::11567474147655": {
       "title": "Nymphali-ex 071/128 — Pokémon 30ᵉ Anniversaire (30C)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-30c-071-nymphali-ex",
       "cat": "set_other"
@@ -8634,7 +8634,7 @@
     },
     "Poke Swiss::16459704893827": {
       "title": "Pokémon -  30th Celebration EN - Booster",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/pokemon-30th-celebration-en-booster",
       "cat": "set_other"
@@ -8781,7 +8781,7 @@
     },
     "Detsuki::15924779188568": {
       "title": "Pokémon 30th Celebration Tech Sticker Collection Set",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-celebration-tech-sticker-collection",
       "cat": "set_other"
@@ -9376,7 +9376,7 @@
     },
     "Zadoys::16165234803071": {
       "title": "30th Celebration Booster DE",
-      "available": false,
+      "available": true,
       "lang": "DE",
       "url": "https://zadoys.ch/products/pokemon-mega-series-30th-celebration-booster-deutsch",
       "cat": "set_other"
@@ -9400,6 +9400,48 @@
       "available": false,
       "lang": "EN",
       "url": "https://tmsbricksshop.ch/products/pokemon-pikachu-ex-30th-celebration-30c-149-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "Poke Swiss::16483572547971": {
+      "title": "Pokémon - 2026 30th Celebrations FR - Celebi Brillant",
+      "available": true,
+      "lang": "FR",
+      "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-fr-celebi-brillant",
+      "cat": "set_other"
+    },
+    "Zadoys::16167771996543": {
+      "title": "Gholdengo 30C 142 EN",
+      "available": true,
+      "lang": "EN",
+      "url": "https://zadoys.ch/products/gholdengo-30th-celebration-142-englisch",
+      "cat": "set_other"
+    },
+    "Zadoys::16167750435199": {
+      "title": "Drifloon 30C 136 EN",
+      "available": true,
+      "lang": "EN",
+      "url": "https://zadoys.ch/products/drifloon-30th-celebration-136-englisch",
+      "cat": "set_other"
+    },
+    "Zadoys::16167266025855": {
+      "title": "Lapras 30C 131 EN",
+      "available": true,
+      "lang": "EN",
+      "url": "https://zadoys.ch/products/lapras-30th-celebration-131-englisch",
+      "cat": "set_other"
+    },
+    "Zadoys::16167263928703": {
+      "title": "Jirachi ex 30C 102 EN",
+      "available": true,
+      "lang": "EN",
+      "url": "https://zadoys.ch/products/jirachi-ex-30th-celebration-102-englisch",
+      "cat": "set_other"
+    },
+    "Zadoys::16167245349247": {
+      "title": "Mewtwo ex 30C 064 EN",
+      "available": true,
+      "lang": "EN",
+      "url": "https://zadoys.ch/products/mewtwo-ex-30th-celebration-064-englisch",
       "cat": "set_other"
     }
   },
