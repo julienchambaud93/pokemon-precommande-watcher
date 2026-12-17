@@ -4273,7 +4273,7 @@
     },
     "Poke Swiss::16370656936323": {
       "title": "Pokémon - 2026 30th Celebrations - Electhor",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-sulfura-copie-1",
       "cat": "set_other"
@@ -4525,7 +4525,7 @@
     },
     "Zadoys::16020645544319": {
       "title": "Lycanroc 30C 138 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/lycanroc-30th-celebration-138-englisch",
       "cat": "set_other"
@@ -4560,7 +4560,7 @@
     },
     "Zadoys::16020559692159": {
       "title": "Mew ex 30C 066 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/mew-ex-30th-celebration-066-englisch",
       "cat": "set_other"
@@ -4602,7 +4602,7 @@
     },
     "Zadoys::16020510310783": {
       "title": "Fuecoco ex 30C 015 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/fuecoco-ex-30th-celebration-015-englisch",
       "cat": "set_other"
@@ -4693,7 +4693,7 @@
     },
     "Poke Swiss::16391309820291": {
       "title": "Pokémon - 2026 30th Celebrations - Famignol",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-famignol",
       "cat": "set_other"
