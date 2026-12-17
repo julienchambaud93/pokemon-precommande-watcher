@@ -3223,14 +3223,14 @@
     },
     "PocketDex::16553535635805": {
       "title": "30 ans Pokémon - Duo Pack - FR",
-      "available": false,
+      "available": true,
       "lang": "FR",
       "url": "https://pocketdex.ch/products/30-ans-pokemon-duo-pack-fr",
       "cat": "set_other"
     },
     "PocketDex::16553528459613": {
       "title": "30 ans Pokémon - Coffret Nymphali-ex - FR",
-      "available": false,
+      "available": true,
       "lang": "FR",
       "url": "https://pocketdex.ch/products/30-ans-pokemon-coffret-nymphali-ex-fr",
       "cat": "set_other"
@@ -3244,7 +3244,7 @@
     },
     "PocketDex::16553504997725": {
       "title": "30 ans Pokémon - Collection Poster - FR",
-      "available": false,
+      "available": true,
       "lang": "FR",
       "url": "https://pocketdex.ch/products/30-ans-pokemon-collection-poster-fr",
       "cat": "set_other"
@@ -3881,7 +3881,7 @@
     },
     "PocketDex::16605230203229": {
       "title": "30 ans Pokémon - Bundle - FR",
-      "available": false,
+      "available": true,
       "lang": "FR",
       "url": "https://pocketdex.ch/products/30-ans-pokemon-bundle-fr",
       "cat": "set_other"
