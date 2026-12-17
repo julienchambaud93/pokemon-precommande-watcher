@@ -3496,7 +3496,7 @@
     },
     "Cardmaniac::10314754228399": {
       "title": "Pokémon TCG – Boosterbundle 30 Jahre",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-boosterbundle-30-jahre",
       "cat": "set_other"
@@ -4707,7 +4707,7 @@
     },
     "Poke Swiss::16391304905091": {
       "title": "Pokémon - 2026 30th Celebrations -  Nymphali ex",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-nymphali-ex",
       "cat": "set_other"
@@ -4770,7 +4770,7 @@
     },
     "Poke Swiss::16391340884355": {
       "title": "Pokémon - 2026 30th Celebrations - Zorua de Hisui",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-zorua-de-hisui",
       "cat": "set_other"
