@@ -549,7 +549,7 @@
     },
     "Pokécado::10925645300054": {
       "title": "Pokémon 30th Celebration Booster Bundle (EN)",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.pokecado.ch/products/pokemon-30th-celebration-booster-bundle-en",
       "cat": "set_other"
@@ -808,7 +808,7 @@
     },
     "Outpost Brussels::15904443924814": {
       "title": "Pokémon · 30e Anniversaire - Coffret Figurine Mew - FR",
-      "available": true,
+      "available": false,
       "lang": "FR",
       "url": "https://outpostbrussels.be/products/pokemon-30e-anniversaire-coffret-figurine-mew-fr-s",
       "cat": "set_other"
@@ -1949,7 +1949,7 @@
     },
     "MaRo Shop::15047248052600": {
       "title": "Pokémon - 30th Celebration - Ultra-Premium Collection Day -EN-",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://www.maro-shop.ch/products/pokemon-30th-celebration-ultra-premium-collection-day-en",
       "cat": "target_upc"
@@ -1970,7 +1970,7 @@
     },
     "MaRo Shop::15047248281976": {
       "title": "Pokémon - 30th Celebration - Ultra-Premium Collection Night -EN-",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://www.maro-shop.ch/products/pokemon-30th-celebration-ultra-premium-collection-night-en",
       "cat": "target_upc"
@@ -2495,7 +2495,7 @@
     },
     "Poke Swiss::16175351497091": {
       "title": "[Précommande] Pokémon 30th Celebration Binder Collection FR/EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-binder-collection-fr-en",
       "cat": "set_other"
@@ -2565,7 +2565,7 @@
     },
     "Poke Swiss::16175117664643": {
       "title": "[Précommande] Pokémon 30th Celebration Battle Deck FR/EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-battle-deck-fr-en",
       "cat": "set_other"
@@ -2747,21 +2747,21 @@
     },
     "Cardmaniac::8686144520367": {
       "title": "Pokémon TCG – Tech-Sticker-Kollektion 30 Jahre – Alola-Kokowei",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-tech-sticker-kollektion-30-jahre-alola-kokowei",
       "cat": "set_other"
     },
     "Cardmaniac::8686140424367": {
       "title": "Pokémon TCG – Tech-Sticker-Kollektion 30 Jahre – Lucario",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-tech-sticker-kollektion-30-jahre-lucario",
       "cat": "set_other"
     },
     "Cardmaniac::8686136623279": {
       "title": "Pokémon TCG – Poster-Kollektion 30 Jahre",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-poster-kollektion-30-jahre",
       "cat": "set_other"
@@ -3272,7 +3272,7 @@
     },
     "LaschoCards::11618649571669": {
       "title": "Pokémon TCG - 30th Celebration Ultra Premium Collection",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://laschocards.ch/products/pokemon-tcg-30th-celebration-ultra-premium-collection",
       "cat": "target_upc"
@@ -3552,7 +3552,7 @@
     },
     "Pokecard Store::15560724152695": {
       "title": "Pokémon 30th Celebration (M6a) Booster Box (CN)",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://pokecard.store/products/pokemon-30th-celebration-m6a-booster-box-cn",
       "cat": "set_other"
@@ -3937,7 +3937,7 @@
     },
     "Poke Swiss::16364075483523": {
       "title": "Pokémon - 2026 30th Celebrations -  Ectoplasma",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-ectoplasma",
       "cat": "set_other"
@@ -3993,7 +3993,7 @@
     },
     "Poke Swiss::16364056379779": {
       "title": "Pokémon - 2026 30th Celebrations - Noctali ex",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-noctali-ex",
       "cat": "set_other"
@@ -5106,7 +5106,7 @@
     },
     "Poke Swiss::16175133065603": {
       "title": "[Précommande] Pokémon 30th Celebration Ditto Premium Coll. FR/EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-ditto-premium-coll-fr-en",
       "cat": "set_other"
@@ -9404,7 +9404,7 @@
     },
     "Poke Swiss::16483572547971": {
       "title": "Pokémon - 2026 30th Celebrations FR - Celebi Brillant",
-      "available": true,
+      "available": false,
       "lang": "FR",
       "url": "https://poke-swiss.ch/products/pokemon-2026-30th-celebrations-fr-celebi-brillant",
       "cat": "set_other"
