@@ -549,7 +549,7 @@
     },
     "Pokécado::10925645300054": {
       "title": "Pokémon 30th Celebration Booster Bundle (EN)",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://www.pokecado.ch/products/pokemon-30th-celebration-booster-bundle-en",
       "cat": "set_other"
@@ -1557,7 +1557,7 @@
     },
     "Poke Swiss::16175197684099": {
       "title": "Pokémon - 30th Celebration 2 Pack Blister - FR/EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/precommande-pokemon-30th-celebration-2-pack-blister-fr-en",
       "cat": "target_etb"
@@ -3825,7 +3825,7 @@
     },
     "Tamori Cards::16222324654405": {
       "title": "ETB | 30TH",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://tamoricards.ch/products/etb-30th",
       "cat": "target_etb"
