@@ -2880,7 +2880,7 @@
     },
     "Collecting Cloud::16503338991965": {
       "title": "Pokémon - Mega Evolution - 30th Celebration Poster Collection (EN)",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://collecting.cloud/products/pokemon-mega-evolution-30th-celebration-poster-collection-en",
       "cat": "set_other"
@@ -2908,7 +2908,7 @@
     },
     "Collecting Cloud::16459606229341": {
       "title": "Pokémon - Mega Evolution - 30th Celebration Elite Trainer Box (EN)",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://collecting.cloud/products/pokemon-mega-evolution-30th-celebration-elite-trainer-box-en",
       "cat": "target_etb"
@@ -6037,14 +6037,14 @@
     },
     "Collecting Cloud::16682789929309": {
       "title": "Pokémon - Mega Evolution - Figure Collection Mewtwo 30th Celebration (EN)",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://collecting.cloud/products/pokemon-mega-evolution-figure-collection-mewtwo-30th-celebration-en",
       "cat": "set_other"
     },
     "Collecting Cloud::16682777018717": {
       "title": "Pokémon - Mega Evolution - Figure Collection Mew 30th Celebration (EN)",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://collecting.cloud/products/pokemon-mega-evolution-figure-collection-mew-30th-celebration-en",
       "cat": "set_other"
@@ -8151,7 +8151,7 @@
     },
     "Collecting Cloud::16729260917085": {
       "title": "Pokémon - Mega Evolution - 30th Celebration Ditto Premium Collection (EN)",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://collecting.cloud/products/pokemon-mega-evolution-30th-celebration-ditto-premium-collection-en",
       "cat": "set_other"
@@ -8627,7 +8627,7 @@
     },
     "Collecting Cloud::16682821419357": {
       "title": "Pokémon - Mega Evolution - Delta Reign Elite Trainer Box (EN)",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://collecting.cloud/products/pokemon-mega-evolution-delta-reign-elite-trainer-box-en",
       "cat": "target_etb"
@@ -9562,6 +9562,20 @@
       "lang": "DE",
       "url": "https://tmsbricksshop.ch/products/pokemon-zacian-v-30th-celebration-30c-ssh-138-deutsch-einzelkarte",
       "cat": "set_other"
+    },
+    "Collecting Cloud::16627944587613": {
+      "title": "Pokémon - Mega Evolution - 30th Celebration Ultra-Premium Collection Day (EN)",
+      "available": true,
+      "lang": "EN",
+      "url": "https://collecting.cloud/products/pokemon-mega-evolution-30th-celebration-ultra-premium-collection-en",
+      "cat": "target_upc"
+    },
+    "Collecting Cloud::16627957825885": {
+      "title": "Pokémon - Mega Evolution - 30th Celebration Ultra-Premium Collection Night (EN)",
+      "available": true,
+      "lang": "EN",
+      "url": "https://collecting.cloud/products/pokemon-mega-evolution-30th-celebration-ultra-premium-collection-night-en",
+      "cat": "target_upc"
     }
   },
   "html": {
