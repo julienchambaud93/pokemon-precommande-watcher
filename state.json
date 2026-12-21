@@ -2908,7 +2908,7 @@
     },
     "Collecting Cloud::16459606229341": {
       "title": "Pokémon - Mega Evolution - 30th Celebration Elite Trainer Box (EN)",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://collecting.cloud/products/pokemon-mega-evolution-30th-celebration-elite-trainer-box-en",
       "cat": "target_etb"
@@ -3279,7 +3279,7 @@
     },
     "Zadoys::15894113583487": {
       "title": "Pokemon - 30th Celebration Booster EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-30th-celebration-booster-englisch",
       "cat": "set_other"
@@ -3552,7 +3552,7 @@
     },
     "Pokecard Store::15560724152695": {
       "title": "Pokémon 30th Celebration (M6a) Booster Box (CN)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://pokecard.store/products/pokemon-30th-celebration-m6a-booster-box-cn",
       "cat": "set_other"
@@ -4833,7 +4833,7 @@
     },
     "Zadoys::16022220538239": {
       "title": "Pikachu 30C 040 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-30th-celebration-040-englisch",
       "cat": "set_other"
@@ -4987,7 +4987,7 @@
     },
     "Pokecard Store::15575008805239": {
       "title": "Preorder Pokémon Delta Reign Booster Box (EN)",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pokecard.store/products/preorder-pokemon-delta-reign-booster-box-en",
       "cat": "set_other"
@@ -6079,7 +6079,7 @@
     },
     "AmazinGames::15284076937291": {
       "title": "Carte Pokemon Megaevoluzione Dominio Delta - (Bundle da 6 Buste)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://amazingames.ch/products/carte-pokemon-megaevoluzione-buio-pesto-bundle-da-6-buste-copia",
       "cat": "set_other"
@@ -6799,7 +6799,7 @@
       "cat": "target_etb"
     },
     "Pokereaves::10334441242971": {
-      "title": "Pokemon Mega 30th anniversary Ultra Premium Collection - ENGLISH",
+      "title": "Pokemon Mega 30th anniversary Ultra Premium Collection Espeon- ENGLISH",
       "available": true,
       "lang": "EN",
       "url": "https://www.pokereaves.ch/products/pre-order-pokemon-mega-evolution-perfect-order-36-packs-english-copy",
@@ -8179,7 +8179,7 @@
     },
     "Zadoys::16117210382719": {
       "title": "30th Celebration Tag + Mega Glurak X Ultra Premium Kollektion DE",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://zadoys.ch/products/pokemon-30th-celebration-tag-mega-glurak-x-ultra-premium-kollektion-deutsch",
       "cat": "target_upc"
@@ -8935,7 +8935,7 @@
     },
     "Pokecard Store::15575008870775": {
       "title": "Pokémon Delta Reign Elite Trainer Box (EN)",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pokecard.store/products/preorder-pokemon-delta-reign-elite-trainer-box-en",
       "cat": "target_etb"
@@ -9446,7 +9446,7 @@
     },
     "Zadoys::16169546219903": {
       "title": "Pikachu ex 30C 054 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-ex-30th-celebration-054-englisch",
       "cat": "set_other"
@@ -9565,7 +9565,7 @@
     },
     "Collecting Cloud::16627944587613": {
       "title": "Pokémon - Mega Evolution - 30th Celebration Ultra-Premium Collection Day (EN)",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://collecting.cloud/products/pokemon-mega-evolution-30th-celebration-ultra-premium-collection-en",
       "cat": "target_upc"
@@ -9576,6 +9576,48 @@
       "lang": "EN",
       "url": "https://collecting.cloud/products/pokemon-mega-evolution-30th-celebration-ultra-premium-collection-night-en",
       "cat": "target_upc"
+    },
+    "Zadoys::16185792364927": {
+      "title": "Eevee DLR 114 EN",
+      "available": true,
+      "lang": "EN",
+      "url": "https://zadoys.ch/products/eevee-delta-reign-114-englisch",
+      "cat": "set_other"
+    },
+    "Zadoys::16185780502911": {
+      "title": "Altaria DLR 116 EN",
+      "available": true,
+      "lang": "EN",
+      "url": "https://zadoys.ch/products/altaria-delta-reign-116-englisch",
+      "cat": "set_other"
+    },
+    "Zadoys::16185775358335": {
+      "title": "Growlithe DLR 106 EN",
+      "available": true,
+      "lang": "EN",
+      "url": "https://zadoys.ch/products/growlithe-delta-reign-106-englisch",
+      "cat": "set_other"
+    },
+    "Zadoys::16185771164031": {
+      "title": "Sprigatito DLR 105 EN",
+      "available": true,
+      "lang": "EN",
+      "url": "https://zadoys.ch/products/sprigatito-delta-reign-105-englisch",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16276610089342": {
+      "title": "Pokémon: Adventure Lantern – Delta Reign (DLR 126) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-adventure-lantern-delta-reign-dlr-126-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16276609630590": {
+      "title": "Pokémon: Legendary Pyroduct – Delta Reign (DLR 095) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-legendary-pyroduct-delta-reign-dlr-095-englisch-einzelkarte",
+      "cat": "set_other"
     }
   },
   "html": {
