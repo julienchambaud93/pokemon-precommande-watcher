@@ -2964,7 +2964,7 @@
     },
     "Pikaversum::15872353730934": {
       "title": "Pokémon TCG: 30th Celebration Booster Box – Simplified Chinese (CN)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-booster-box-simplified-chinese",
       "cat": "set_other"
@@ -7052,7 +7052,7 @@
     },
     "Swiss Pokéshop::11567473852743": {
       "title": "Sulfura 130/128 — Pokémon 30ᵉ Anniversaire (30C)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://swiss-pokeshop.ch/products/pokemon-30c-130-sulfura",
       "cat": "set_other"
@@ -9509,7 +9509,7 @@
     },
     "Zadoys::16169616834943": {
       "title": "Pikachu ex 30C 149 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-ex-30th-celebration-149-englisch",
       "cat": "set_other"
