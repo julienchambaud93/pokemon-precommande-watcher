@@ -2005,7 +2005,7 @@
     },
     "Pikaversum::15840203538806": {
       "title": "Pokémon TCG: 30th Celebration Sylveon ex Box & Greninja ex Box",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-sylveon-ex-box-greninja-ex-box",
       "cat": "set_other"
@@ -9938,7 +9938,7 @@
     "Smyths Toys CH::https://www.smythstoys.com": []
   },
   "hb": {
-    "minuit": "2026-12-22",
+    "minuit": "2026-12-23",
     "midi": "2026-12-22"
   },
   "seeded_sites": [
