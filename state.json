@@ -8634,7 +8634,7 @@
     },
     "Poke Swiss::16459704893827": {
       "title": "Pokémon -  30th Celebration EN - Booster",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://poke-swiss.ch/products/pokemon-30th-celebration-en-booster",
       "cat": "set_other"
@@ -9646,6 +9646,27 @@
       "lang": "EN",
       "url": "https://collecting.cloud/products/pokemon-mega-evolution-delta-reign-sleeved-booster-pack-en",
       "cat": "set_other"
+    },
+    "Tamori Cards::16527023571269": {
+      "title": "Lapras | 30C 131/128",
+      "available": true,
+      "lang": "EN",
+      "url": "https://tamoricards.ch/products/lapras-30c-131-128",
+      "cat": "set_other"
+    },
+    "Tamori Cards::16527023735109": {
+      "title": "Charizard | 30C BS004",
+      "available": true,
+      "lang": "EN",
+      "url": "https://tamoricards.ch/products/charizard-30c-bs004",
+      "cat": "set_other"
+    },
+    "Tamori Cards::16527024095557": {
+      "title": "Sylveon ex | 30C 153/128",
+      "available": true,
+      "lang": "EN",
+      "url": "https://tamoricards.ch/products/sylveon-ex-30c-153-128",
+      "cat": "set_other"
     }
   },
   "html": {
@@ -10015,7 +10036,7 @@
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box-EN": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Collection-EN": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Night-Collection-EN": "out",
-    "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box": "out",
+    "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Elite-Trainer-Box": "in",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Day-Collection": "out",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-TCG-30th-Celebration-Ultra-Premium-Night-Collection": "out",
     "MaRo Shop::https://www.maro-shop.ch/products/pokemon-30-jahre-top-trainer-box-ttb-de": "out",
