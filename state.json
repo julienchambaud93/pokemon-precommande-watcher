@@ -6149,7 +6149,7 @@
     },
     "Pikaversum::16004710039926": {
       "title": "Heatmor (German) [DLR - 024/103]",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://pikaversum.ch/products/heatmor-dlr-024-103",
       "cat": "set_other"
@@ -6163,7 +6163,7 @@
     },
     "Pikaversum::16004709253494": {
       "title": "Altaria (German) [DLR - 082/103]",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://pikaversum.ch/products/altaria-082-103-dlr-082-103",
       "cat": "set_other"
@@ -6177,21 +6177,21 @@
     },
     "Pikaversum::16004708532598": {
       "title": "Miraidon (German) [DLR - 042/103]",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://pikaversum.ch/products/miraidon-dlr-042-103",
       "cat": "set_other"
     },
     "Pikaversum::16004708172150": {
       "title": "Jellicent (German) [DLR - 028/103]",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://pikaversum.ch/products/jellicent-dlr-028-103",
       "cat": "set_other"
     },
     "Pikaversum::16004707811702": {
       "title": "Mantine (German) [DLR - 025/103]",
-      "available": true,
+      "available": false,
       "lang": "DE",
       "url": "https://pikaversum.ch/products/mantine-dlr-025-103",
       "cat": "set_other"
@@ -6506,7 +6506,7 @@
     },
     "Pikaversum::16004701880694": {
       "title": "Vespiquen [DLR - 007/103]",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/vespiquen-dlr-007-103",
       "cat": "set_other"
@@ -8242,7 +8242,7 @@
     },
     "Cardmaniac::10383676244143": {
       "title": "Pokémon TCG – Ultra-Premium-Kollektion 30 Jahre – Tag",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-ultra-premium-kollektion-30-jahre-tag",
       "cat": "target_upc"
