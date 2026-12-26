@@ -3825,7 +3825,7 @@
     },
     "Tamori Cards::16222324654405": {
       "title": "ETB | 30TH",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://tamoricards.ch/products/etb-30th",
       "cat": "target_etb"
@@ -8298,7 +8298,7 @@
     },
     "Collecting Cloud::16682831774045": {
       "title": "Pokémon - Mega Evolution - Delta Reign Booster Display (EN)",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://collecting.cloud/products/pokemon-mega-evolution-delta-reign-booster-display-en",
       "cat": "set_other"
@@ -8802,7 +8802,7 @@
     },
     "Detsuki::15919418311000": {
       "title": "Pokémon 30th Celebration 2-Pack Blister",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://detsuki.ch/products/pokemon-30th-celebration-2-pack-blister",
       "cat": "set_other"
@@ -9701,6 +9701,27 @@
       "available": true,
       "lang": "FR",
       "url": "https://tamoricards.ch/products/darkrai-et-cresselia-legende-99-102-30ᵉ-anniversaire",
+      "cat": "set_other"
+    },
+    "LaschoCards::11944677245269": {
+      "title": "Pokémon TCG - 6 Booster Packs JPN mit 30th Celebration & 151",
+      "available": true,
+      "lang": "?",
+      "url": "https://laschocards.ch/products/pokemon-tcg-6-booster-packs-jpn-mit-30th-celebration-151",
+      "cat": "set_other"
+    },
+    "LaschoCards::11944652243285": {
+      "title": "Pokémon TCG - 5 Booster Packs mit 30th Celebration & Ascended Heroes",
+      "available": true,
+      "lang": "?",
+      "url": "https://laschocards.ch/products/pokemon-tcg-5-booster-packs-mit-30th-celebration-ascended-heroes",
+      "cat": "set_other"
+    },
+    "LaschoCards::11944608858453": {
+      "title": "Pokémon TCG - 12 Booster Packs mit Prismatic Evolutions & 30th Celebration",
+      "available": true,
+      "lang": "?",
+      "url": "https://laschocards.ch/products/pokemon-tcg-12-booster-packs-mit-prismatic-evolutions-30th-celebration",
       "cat": "set_other"
     }
   },
