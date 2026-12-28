@@ -3272,7 +3272,7 @@
     },
     "LaschoCards::11618649571669": {
       "title": "Pokémon TCG - Mega Evolution ME5.5: 30th Celebration Ultra-Premium Collection (UPC)",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://laschocards.ch/products/pokemon-tcg-30th-celebration-ultra-premium-collection",
       "cat": "target_upc"
@@ -8235,7 +8235,7 @@
     },
     "Cardmaniac::10383722217647": {
       "title": "Pokémon TCG – Ultra-Premium-Kollektion 30 Jahre – Nacht",
-      "available": false,
+      "available": true,
       "lang": "?",
       "url": "https://cardmaniac.ch/products/pokemon-tcg-ultra-premium-kollektion-30-jahre-nacht",
       "cat": "target_upc"
@@ -9729,6 +9729,27 @@
       "available": true,
       "lang": "FR",
       "url": "https://tamoricards.ch/products/tripack-30th",
+      "cat": "set_other"
+    },
+    "Pokécado::11640073257302": {
+      "title": "Pokémon Enhanced 2-Pack Blister Flygon, Goodra & Kommo-o (FR)",
+      "available": false,
+      "lang": "FR",
+      "url": "https://www.pokecado.ch/products/pokemon-enhanced-2-pack-blister-flygon-goodra-kommo-o-fr",
+      "cat": "set_other"
+    },
+    "Pokécado::11640073191766": {
+      "title": "Pokémon Enhanced 2-Pack Blister Flygon, Goodra & Kommo-o (DE)",
+      "available": false,
+      "lang": "DE",
+      "url": "https://www.pokecado.ch/products/pokemon-enhanced-2-pack-blister-flygon-goodra-kommo-o-de",
+      "cat": "set_other"
+    },
+    "Pokécado::11640073093462": {
+      "title": "Pokémon Enhanced 2-Pack Blister Flygon, Goodra & Kommo-o (EN)",
+      "available": false,
+      "lang": "EN",
+      "url": "https://www.pokecado.ch/products/pokemon-enhanced-2-pack-blister-flygon-goodra-kommo-o-en",
       "cat": "set_other"
     }
   },
