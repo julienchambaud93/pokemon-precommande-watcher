@@ -9502,7 +9502,7 @@
     },
     "Zadoys::16169621979519": {
       "title": "Sneasel 30C NG25 EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/sneasel-30th-celebration-ng25-englisch",
       "cat": "set_other"
@@ -9827,6 +9827,13 @@
       "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/jirachi-ex-30th-celebration-155-englisch",
+      "cat": "set_other"
+    },
+    "Zadoys::16214004826495": {
+      "title": "Gengar ex 30C 154 EN",
+      "available": true,
+      "lang": "EN",
+      "url": "https://zadoys.ch/products/gengar-ex-30th-celebration-154-englisch",
       "cat": "set_other"
     }
   },
