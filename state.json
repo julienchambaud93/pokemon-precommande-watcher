@@ -5540,7 +5540,7 @@
     },
     "Pikaversum::15989952282998": {
       "title": "Articuno (German) [30C - 132/128]",
-      "available": false,
+      "available": true,
       "lang": "DE",
       "url": "https://pikaversum.ch/products/articuno-132-128-me-30th-celebration-716220",
       "cat": "set_other"
@@ -8830,7 +8830,7 @@
     },
     "Pikaversum::16064116195702": {
       "title": "Talonflame ex [DLR - 088/103]",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/talonflame-ex-088-103-dlr-088-103",
       "cat": "set_other"
@@ -9750,6 +9750,27 @@
       "available": false,
       "lang": "EN",
       "url": "https://www.pokecado.ch/products/pokemon-enhanced-2-pack-blister-flygon-goodra-kommo-o-en",
+      "cat": "set_other"
+    },
+    "Pikaversum::16122369180022": {
+      "title": "Aarune [DLR - 125/103]",
+      "available": true,
+      "lang": "EN",
+      "url": "https://pikaversum.ch/products/aarune-125-103-dlr-125-103",
+      "cat": "set_other"
+    },
+    "Pikaversum::16122368262518": {
+      "title": "Masquerain [DLR - 104/103]",
+      "available": true,
+      "lang": "EN",
+      "url": "https://pikaversum.ch/products/masquerain-104-103-dlr-104-103",
+      "cat": "set_other"
+    },
+    "Pikaversum::16122367672694": {
+      "title": "Jirachi ex [30C - 102/128]",
+      "available": true,
+      "lang": "EN",
+      "url": "https://pikaversum.ch/products/jirachi-ex-102-128-30c-102-128",
       "cat": "set_other"
     }
   },
