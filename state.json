@@ -850,7 +850,7 @@
     },
     "Outpost Brussels::15904438911310": {
       "title": "Pokémon · 30e Anniversaire - Pack 2 Boosters Évoli - FR",
-      "available": false,
+      "available": true,
       "lang": "FR",
       "url": "https://outpostbrussels.be/products/pokemon-30e-anniversaire-pack-2-boosters-evoli-fr-s",
       "cat": "set_other"
@@ -9677,7 +9677,7 @@
     },
     "Tamori Cards::16527019901253": {
       "title": "Solgaleo GX | 30C SUM089",
-      "available": true,
+      "available": false,
       "lang": "FR",
       "url": "https://tamoricards.ch/products/solgaleo-gx-30c-sum089",
       "cat": "set_other"
@@ -9838,7 +9838,7 @@
     },
     "Zadoys::16214097265023": {
       "title": "Erika's Jigglypuff 30C GC69 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/erikas-jigglypuff-30th-celebration-gc69-englisch",
       "cat": "set_other"
@@ -9880,7 +9880,7 @@
     },
     "Zadoys::16214202253695": {
       "title": "Pikachu 30C BS58 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-30th-celebration-bs58-englisch",
       "cat": "set_other"
@@ -10423,7 +10423,8 @@
     "Amazing Toys::https://amazingtoys.ch/Pokemon-30th-Celebration-Ultra-Premium-Collection-Night-Deck-Box": "in",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-30th-Celebration-Ultra-Premium-Collection-Night-Playmat": "in",
     "Amazing Toys::https://amazingtoys.ch/Pokemon-30th-Celebration-Ultra-Premium-Collection-Night-Sleeves-65": "out",
-    "Zadoys::https://zadoys.ch/products/pokemon-30th-celebration-tag-mega-glurak-x-ultra-premium-kollektion-deutsch": "in"
+    "Zadoys::https://zadoys.ch/products/pokemon-30th-celebration-tag-mega-glurak-x-ultra-premium-kollektion-deutsch": "in",
+    "Amazing Toys::https://amazingtoys.ch/30th-Anniversary-Elite-Trainer-Box-Damage-Counter-Dice-Competition-legal-Coin-Flip-Plastic-Coin": "in"
   },
   "mails_seen": [
     "<AM0PR10MB31395858FE206FE802B1F5EBE5A52@AM0PR10MB3139.EURPRD10.PROD.OUTLOOK.COM>",
