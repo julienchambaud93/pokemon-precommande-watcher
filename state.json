@@ -2026,7 +2026,7 @@
     },
     "Pikaversum::15839832637814": {
       "title": "Pokémon TCG: 30th Celebration Elite Trainer Box",
-      "available": true,
+      "available": false,
       "lang": "?",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-elite-trainer-box",
       "cat": "target_etb"
@@ -3279,7 +3279,7 @@
     },
     "Zadoys::15894113583487": {
       "title": "Pokemon - 30th Celebration Booster EN",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-30th-celebration-booster-englisch",
       "cat": "set_other"
@@ -4826,7 +4826,7 @@
     },
     "Zadoys::16022222274943": {
       "title": "Pikachu 30C 041 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-30th-celebration-041-englisch",
       "cat": "set_other"
@@ -5008,7 +5008,7 @@
     },
     "Zadoys::16023491051903": {
       "title": "Pikachu 30C 050 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-30th-celebration-050-englisch",
       "cat": "set_other"
@@ -9663,7 +9663,7 @@
     },
     "Tamori Cards::16527024095557": {
       "title": "Sylveon ex | 30C 153/128",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://tamoricards.ch/products/sylveon-ex-30c-153-128",
       "cat": "set_other"
@@ -9873,7 +9873,7 @@
     },
     "Zadoys::16214218735999": {
       "title": "Darkrai & Cresselia LEGEND 30C TM99 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/darkrai-cresselia-legend-30th-celebration-tm99-englisch",
       "cat": "set_other"
@@ -9960,6 +9960,62 @@
       "available": false,
       "lang": "EN",
       "url": "https://tmsbricksshop.ch/products/pokemon-chandelure-30th-celebration-30c-137-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "Tamori Cards::16545915830597": {
+      "title": "Miaouss | 30C 144/128",
+      "available": true,
+      "lang": "FR",
+      "url": "https://tamoricards.ch/products/miaouss-30c-144-128",
+      "cat": "set_other"
+    },
+    "Tamori Cards::16545916354885": {
+      "title": "Noadkoko d'Alola | 30C 129/128",
+      "available": true,
+      "lang": "FR",
+      "url": "https://tamoricards.ch/products/noadkoko-dalola-30c-129-128",
+      "cat": "set_other"
+    },
+    "Tamori Cards::16545915928901": {
+      "title": "Baudrive | 30C 136/128",
+      "available": true,
+      "lang": "FR",
+      "url": "https://tamoricards.ch/products/baudrive-30c-136-128",
+      "cat": "set_other"
+    },
+    "Tamori Cards::16545916256581": {
+      "title": "Salarsen | 30C 134/128",
+      "available": true,
+      "lang": "FR",
+      "url": "https://tamoricards.ch/products/salarsen-30c-134-128",
+      "cat": "set_other"
+    },
+    "Tamori Cards::16545916092741": {
+      "title": "Zorua de Hisui | 30C 145/128",
+      "available": true,
+      "lang": "FR",
+      "url": "https://tamoricards.ch/products/zorua-de-hisui-30c-145-128",
+      "cat": "set_other"
+    },
+    "Tamori Cards::16545916420421": {
+      "title": "Lokhlass | 30C 131/128",
+      "available": true,
+      "lang": "FR",
+      "url": "https://tamoricards.ch/products/lokhlass-30c-131-128",
+      "cat": "set_other"
+    },
+    "Tamori Cards::16519753204037": {
+      "title": "Ékaïser | 30C 143/128",
+      "available": true,
+      "lang": "FR",
+      "url": "https://tamoricards.ch/products/ekaiser-30c-143-128",
+      "cat": "set_other"
+    },
+    "Tamori Cards::16519752941893": {
+      "title": "Articuno | 30C 132/128",
+      "available": true,
+      "lang": "EN",
+      "url": "https://tamoricards.ch/products/articuno-30c-132-128",
       "cat": "set_other"
     }
   },
