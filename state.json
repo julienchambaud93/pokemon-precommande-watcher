@@ -759,7 +759,7 @@
     },
     "Outpost Brussels::15904443597134": {
       "title": "Pokémon · 30th Celebration - Umbreon ex Ultra-Premium Collection - EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://outpostbrussels.be/products/pokemon-30th-celebration-ultra-premium-collection-night-en-s",
       "cat": "target_upc"
@@ -3881,7 +3881,7 @@
     },
     "PocketDex::16605230203229": {
       "title": "30 ans Pokémon - Bundle - FR",
-      "available": true,
+      "available": false,
       "lang": "FR",
       "url": "https://pocketdex.ch/products/30-ans-pokemon-bundle-fr",
       "cat": "set_other"
@@ -4588,7 +4588,7 @@
     },
     "Zadoys::16020545732991": {
       "title": "Gengar ex 30C 090 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/gengar-ex-30th-celebration-090-englisch",
       "cat": "set_other"
@@ -9355,7 +9355,7 @@
     },
     "Zadoys::16164035985791": {
       "title": "Pokémon Catcher DLR 129 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pokemon-catcher-delta-reign-129-englisch",
       "cat": "set_other"
@@ -9446,7 +9446,7 @@
     },
     "Zadoys::16169546219903": {
       "title": "Pikachu ex 30C 054 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-ex-30th-celebration-054-englisch",
       "cat": "set_other"
@@ -9621,7 +9621,7 @@
     },
     "Zadoys::16185806946687": {
       "title": "Mega Golurk ex DLR 137 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/mega-golurk-ex-delta-reign-137-englisch",
       "cat": "set_other"
@@ -9845,7 +9845,7 @@
     },
     "Zadoys::16214112698751": {
       "title": "Shining Celebi 30C NDE106 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/shining-celebi-30th-celebration-nde106-englisch",
       "cat": "set_other"
@@ -10016,6 +10016,97 @@
       "available": true,
       "lang": "EN",
       "url": "https://tamoricards.ch/products/articuno-30c-132-128",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16294955417982": {
+      "title": "Pokémon: Mega Golurk ex – Delta Reign (DLR 047) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-mega-golurk-ex-delta-reign-dlr-047-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16294955319678": {
+      "title": "Pokémon: Mega Rayquaza ex – Delta Reign (DLR 084) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-mega-rayquaza-ex-delta-reign-dlr-084-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16294955155838": {
+      "title": "Pokémon: Wishiwashi ex – Delta Reign (DLR 029) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-wishiwashi-ex-delta-reign-dlr-029-englisch-einzelkarte-tms-bricks",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16294955090302": {
+      "title": "Pokémon: Heat Rotom ex – Delta Reign (DLR 023) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-heat-rotom-ex-delta-reign-dlr-023-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16294955057534": {
+      "title": "Pokémon: Talonflame ex – Delta Reign (DLR 088) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-talonflame-ex-delta-reign-dlr-088-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16294928253310": {
+      "title": "Pokémon: Morpeko – 30th Celebration (30C 135) – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-morpeko-30th-celebration-30c-135-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16294773817726": {
+      "title": "Pokémon: Zinnia's Trust – Delta Reign (DLR 103) Reverse Holo – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-zinnia-s-trust-delta-reign-dlr-103-reverse-holo-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16294773784958": {
+      "title": "Pokémon: Sprigatito – Delta Reign (DLR 012) Reverse Holo – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-sprigatito-delta-reign-dlr-012-reverse-holo-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16294773719422": {
+      "title": "Pokémon: Frillish – Delta Reign (DLR 027) Reverse Holo – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-frillish-delta-reign-dlr-027-reverse-holo-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16294773653886": {
+      "title": "Pokémon: Hakamo-o – Delta Reign (DLR 074) Reverse Holo – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-hakamo-o-delta-reign-dlr-074-reverse-holo-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16294773621118": {
+      "title": "Pokémon: Masquerain – Delta Reign (DLR 003) Reverse Holo – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-masquerain-delta-reign-dlr-003-reverse-holo-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16294773588350": {
+      "title": "Pokémon: Tauros – Delta Reign (DLR 077) Reverse Holo – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-tauros-delta-reign-dlr-077-reverse-holo-englisch-einzelkarte",
+      "cat": "set_other"
+    },
+    "TMS Bricks Shop::16294773522814": {
+      "title": "Pokémon: Pincurchin – Delta Reign (DLR 036) Reverse Holo – Einzelkarte",
+      "available": false,
+      "lang": "EN",
+      "url": "https://tmsbricksshop.ch/products/pokemon-pincurchin-delta-reign-dlr-036-reverse-holo-englisch-einzelkarte",
       "cat": "set_other"
     }
   },
