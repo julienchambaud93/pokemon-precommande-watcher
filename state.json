@@ -5001,7 +5001,7 @@
     },
     "Zadoys::16023492362623": {
       "title": "Pikachu 30C 051 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-30th-celebration-051-englisch",
       "cat": "set_other"
@@ -5029,7 +5029,7 @@
     },
     "Zadoys::16023476797823": {
       "title": "Pikachu 30C 047 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/pikachu-30th-celebration-047-englisch",
       "cat": "set_other"
@@ -5652,7 +5652,7 @@
     },
     "Zadoys::16059037778303": {
       "title": "Mega Rayquaza ex DLR 084 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/mega-rayquaza-ex-delta-reign-084-englisch",
       "cat": "set_other"
@@ -6877,7 +6877,7 @@
     },
     "Pikaversum::16023523688822": {
       "title": "Pokémon TCG: 30th Celebration – Tech Sticker Collection Display (12 Stück) / EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-tech-sticker-collection-display-en",
       "cat": "set_other"
@@ -8123,7 +8123,7 @@
     },
     "Pikaversum::16042940039542": {
       "title": "Pokémon TCG: 30th Celebration – Tech Sticker Collection (Englisch)",
-      "available": false,
+      "available": true,
       "lang": "EN",
       "url": "https://pikaversum.ch/products/pokemon-tcg-30th-celebration-tech-sticker-collection-englisch",
       "cat": "set_other"
@@ -9488,7 +9488,7 @@
     },
     "Zadoys::16169581773183": {
       "title": "Moltres 30C 130 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/moltres-30th-celebration-130-englisch",
       "cat": "set_other"
@@ -9866,7 +9866,7 @@
     },
     "Zadoys::16214182822271": {
       "title": "Solgaleo GX 30C SUM89 EN",
-      "available": true,
+      "available": false,
       "lang": "EN",
       "url": "https://zadoys.ch/products/solgaleo-gx-30th-celebration-sum89-englisch",
       "cat": "set_other"
